@@ -1,0 +1,56 @@
+{
+  "date": "2026-06-12",
+  "prediction": "UP",
+  "probability_up": 0.521163471754937,
+  "model_used": "Gradient Boosting",
+  "top_factors": [
+    {
+      "feature": "volume_change",
+      "value": -0.2940018859932225,
+      "direction": "Negative",
+      "importance": 0.08371855640254196
+    },
+    {
+      "feature": "bb_width",
+      "value": 0.1376046923068924,
+      "direction": "Negative",
+      "importance": 0.06903358113294542
+    },
+    {
+      "feature": "rsi_14",
+      "value": 42.33797431990056,
+      "direction": "Negative",
+      "importance": 0.06337295044535966
+    },
+    {
+      "feature": "return_1d",
+      "value": 0.0015620019126554,
+      "direction": "Positive",
+      "importance": 0.05798850162602494
+    },
+    {
+      "feature": "dist_from_sma50",
+      "value": -0.0073269333773603,
+      "direction": "Negative",
+      "importance": 0.05670038334157708
+    },
+    {
+      "feature": "oc_range",
+      "value": 0.0016108651277529,
+      "direction": "Positive",
+      "importance": 0.05551239981065984
+    },
+    {
+      "feature": "drawdown",
+      "value": -0.1285774940977762,
+      "direction": "Positive",
+      "importance": 0.055153742712249786
+    },
+    {
+      "feature": "volatility_50",
+      "value": 0.0253186062258397,
+      "direction": "Negative",
+      "importance": 0.051841577909181355
+    }
+  ]
+}

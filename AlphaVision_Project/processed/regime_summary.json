@@ -1,0 +1,56 @@
+{
+  "clusters": [
+    {
+      "cluster": 0,
+      "avg_return_20d": 0.2985430920101221,
+      "avg_volatility": 0.06384737699073445,
+      "avg_momentum": 0.4641568630291661,
+      "avg_volume_ratio": 1.2022580423916696,
+      "avg_rsi": 66.62799949247216,
+      "count": 673,
+      "pct_of_days": 9.8,
+      "regime_name": "High-Volatility Growth"
+    },
+    {
+      "cluster": 1,
+      "avg_return_20d": 0.0924227436310574,
+      "avg_volatility": 0.02452137979576422,
+      "avg_momentum": 0.3793467563853907,
+      "avg_volume_ratio": 0.9767319515583472,
+      "avg_rsi": 64.03768991232909,
+      "count": 3222,
+      "pct_of_days": 46.9,
+      "regime_name": "Sideways / Stable"
+    },
+    {
+      "cluster": 2,
+      "avg_return_20d": 0.16709783959174804,
+      "avg_volatility": 0.028840527093411672,
+      "avg_momentum": 14.416327714920044,
+      "avg_volume_ratio": 0.9754119302213542,
+      "avg_rsi": 71.92410167680933,
+      "count": 200,
+      "pct_of_days": 2.9,
+      "regime_name": "Strong Bullish"
+    },
+    {
+      "cluster": 3,
+      "avg_return_20d": -0.09526184164042766,
+      "avg_volatility": 0.034772275258935226,
+      "avg_momentum": -0.8349047558192937,
+      "avg_volume_ratio": 1.004574961971323,
+      "avg_rsi": 37.46017127749409,
+      "count": 2776,
+      "pct_of_days": 40.4,
+      "regime_name": "Bearish / High Risk"
+    }
+  ],
+  "avg_duration_days": {
+    "Bearish / High Risk": 8.6,
+    "High-Volatility Growth": 6.4,
+    "Sideways / Stable": 8.5,
+    "Strong Bullish": 4.3
+  },
+  "total_transitions": 853,
+  "current_regime": "Bearish / High Risk"
+}

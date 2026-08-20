@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AlphaVision — NVIDIA Quantitative Market Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg: #0E1116;
+    --panel: #161A22;
+    --panel-2: #1C212C;
+    --border: #262C38;
+    --text: #E8EAED;
+    --text-dim: #8B93A3;
+    --text-faint: #5C6473;
+    --up: #4ADE9E;
+    --down: #F2665B;
+    --amber: #F2C14E;
+    --blue: #6EA8FE;
+    --violet: #B79CFF;
+    --mono: 'IBM Plex Mono', monospace;
+    --sans: 'IBM Plex Sans', sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--text); font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--up); color:#0E1116; }
+
+  /* ---------- TOP STATUS BAR ---------- */
+  .statusbar{
+    display:flex; align-items:center; gap:28px;
+    padding:10px 24px; background:var(--panel-2); border-bottom:1px solid var(--border);
+    font-family:var(--mono); font-size:12.5px; color:var(--text-dim);
+    overflow-x:auto; white-space:nowrap;
+  }
+  .statusbar b{ color:var(--text); font-weight:600; }
+  .statusbar .pos{ color:var(--up); }
+  .statusbar .neg{ color:var(--down); }
+  .statusbar .dot{ width:6px;height:6px;border-radius:50%; background:var(--up); display:inline-block; margin-right:6px; box-shadow:0 0 8px var(--up);}
+
+  /* ---------- HEADER ---------- */
+  header{ padding:28px 32px 8px; }
+  .eyebrow{ font-family:var(--mono); font-size:11px; letter-spacing:2px; color:var(--text-faint); text-transform:uppercase; }
+  h1{ font-size:28px; font-weight:600; margin-top:4px; letter-spacing:-0.02em; }
+  h1 span{ color:var(--up); }
+  .subtitle{ color:var(--text-dim); font-size:13.5px; margin-top:6px; max-width:720px; line-height:1.5; }
+
+  /* ---------- REGIME TICKER (signature element) ---------- */
+  .ticker-wrap{ padding:0 32px; margin:18px 0 4px; }
+  .ticker-label{ font-family:var(--mono); font-size:10.5px; color:var(--text-faint); letter-spacing:1.5px; text-transform:uppercase; margin-bottom:6px; }
+  .ticker{ display:flex; height:26px; border-radius:4px; overflow:hidden; border:1px solid var(--border); }
+  .ticker .seg{ height:100%; min-width:1px; }
+  .ticker-legend{ display:flex; gap:16px; margin-top:8px; flex-wrap:wrap; }
+  .ticker-legend .item{ display:flex; align-items:center; gap:6px; font-size:11.5px; color:var(--text-dim); font-family:var(--mono); }
+  .ticker-legend .sw{ width:10px; height:10px; border-radius:2px; }
+
+  /* ---------- TABS ---------- */
+  nav.tabs{
+    display:flex; gap:4px; padding:20px 32px 0; border-bottom:1px solid var(--border);
+    overflow-x:auto;
+  }
+  nav.tabs button{
+    background:none; border:none; color:var(--text-dim); font-family:var(--sans);
+    font-size:13.5px; font-weight:500; padding:10px 16px; cursor:pointer;
+    border-bottom:2px solid transparent; white-space:nowrap; transition:all .15s;
+  }
+  nav.tabs button:hover{ color:var(--text); }
+  nav.tabs button.active{ color:var(--up); border-bottom-color:var(--up); }
+
+  main{ padding:24px 32px 60px; max-width:1400px; margin:0 auto; }
+  .view{ display:none; animation:fadein .25s ease; }
+  .view.active{ display:block; }
+  @keyframes fadein{ from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);} }
+
+  .grid{ display:grid; gap:16px; }
+  .grid-4{ grid-template-columns:repeat(4,1fr); }
+  .grid-3{ grid-template-columns:repeat(3,1fr); }
+  .grid-2{ grid-template-columns:repeat(2,1fr); }
+  @media(max-width:1000px){ .grid-4{grid-template-columns:repeat(2,1fr);} .grid-3{grid-template-columns:repeat(2,1fr);} .grid-2{grid-template-columns:1fr;} }
+  @media(max-width:640px){ .grid-4,.grid-3{grid-template-columns:1fr;} }
+
+  .card{
+    background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:18px 20px;
+  }
+  .card h3{ font-size:12px; font-weight:600; color:var(--text-dim); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .stat{ font-family:var(--mono); font-size:26px; font-weight:600; }
+  .stat.up{ color:var(--up); } .stat.down{ color:var(--down); }
+  .stat-sub{ font-size:11.5px; color:var(--text-faint); margin-top:4px; font-family:var(--mono); }
+
+  .section-title{ font-size:15px; font-weight:600; margin:28px 0 12px; color:var(--text); display:flex; align-items:center; gap:8px;}
+  .section-title:first-child{ margin-top:0; }
+  .section-title .n{ font-family:var(--mono); color:var(--text-faint); font-size:12px; }
+
+  .chart-box{ position:relative; height:280px; }
+  .chart-box.tall{ height:340px; }
+
+  table{ width:100%; border-collapse:collapse; font-family:var(--mono); font-size:12.5px; }
+  th{ text-align:left; color:var(--text-faint); font-weight:500; padding:8px 10px; border-bottom:1px solid var(--border); text-transform:uppercase; font-size:10.5px; letter-spacing:0.5px;}
+  td{ padding:8px 10px; border-bottom:1px solid #1D212B; color:var(--text-dim); }
+  tr:hover td{ background:var(--panel-2); color:var(--text); }
+
+  .badge{ display:inline-block; padding:2px 8px; border-radius:20px; font-size:11px; font-family:var(--mono); font-weight:600; }
+  .badge.bullish{ background:rgba(74,222,158,0.12); color:var(--up); }
+  .badge.bearish{ background:rgba(242,102,91,0.12); color:var(--down); }
+  .badge.stable{ background:rgba(110,168,254,0.12); color:var(--blue); }
+  .badge.volatile{ background:rgba(242,193,78,0.12); color:var(--amber); }
+
+  .factor-bar{ display:flex; align-items:center; gap:10px; padding:6px 0; }
+  .factor-name{ width:170px; font-family:var(--mono); font-size:12px; color:var(--text-dim); flex-shrink:0;}
+  .factor-track{ flex:1; height:6px; background:#20242F; border-radius:3px; overflow:hidden; }
+  .factor-fill{ height:100%; border-radius:3px; }
+  .factor-val{ font-family:var(--mono); font-size:11.5px; color:var(--text-faint); width:50px; text-align:right; }
+
+  .disclaimer{ background:var(--panel-2); border:1px solid var(--border); border-radius:8px; padding:14px 18px; font-size:12px; color:var(--text-dim); line-height:1.6; margin-top:20px;}
+  .disclaimer b{ color:var(--amber); }
+
+  .model-row{ display:flex; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid #1D212B; }
+  .model-row:last-child{ border-bottom:none; }
+  .model-name{ width:170px; font-weight:600; font-size:13px; }
+  .model-name.best::after{ content:'★ BEST'; font-family:var(--mono); font-size:9px; color:var(--amber); margin-left:8px; vertical-align:middle;}
+  .metric-pill{ font-family:var(--mono); font-size:11.5px; color:var(--text-dim); background:#1C212C; padding:4px 9px; border-radius:4px; }
+
+  .legend-row{ display:flex; gap:18px; flex-wrap:wrap; margin-top:10px; }
+  .legend-row .item{ display:flex; align-items:center; gap:6px; font-size:11.5px; color:var(--text-dim); font-family:var(--mono);}
+  .legend-row .sw{ width:12px; height:3px; border-radius:2px; }
+
+  ::-webkit-scrollbar{ height:8px; width:8px; }
+  ::-webkit-scrollbar-thumb{ background:#2A303C; border-radius:4px; }
+  footer{ text-align:center; padding:24px; color:var(--text-faint); font-size:11px; font-family:var(--mono); border-top:1px solid var(--border);}
+</style>
+</head>
+<body>
+
+<div class="statusbar" id="statusbar"></div>
+
+<header>
+  <div class="eyebrow">Quantitative Market Intelligence</div>
+  <h1>Alpha<span>Vision</span> — NVIDIA</h1>
+  <div class="subtitle">End-to-end analysis of NVDA's full trading history (1999–present): behavioral regimes, anomaly detection, next-day direction modeling, and explainability — in one dashboard.</div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-label">Market regime timeline · 1999 → present</div>
+  <div class="ticker" id="regimeTicker"></div>
+  <div class="ticker-legend" id="regimeLegend"></div>
+</div>
+
+<nav class="tabs" id="tabs">
+  <button data-view="overview" class="active">Overview</button>
+  <button data-view="historical">Historical Analysis</button>
+  <button data-view="technical">Technical Analysis</button>
+  <button data-view="regime">Market Regime</button>
+  <button data-view="anomaly">Anomaly Detection</button>
+  <button data-view="ml">ML Prediction</button>
+</nav>
+
+<main>
+
+  <!-- ============ OVERVIEW ============ -->
+  <div class="view active" id="view-overview">
+    <div class="grid grid-4" id="overviewCards"></div>
+
+    <div class="section-title">Price History <span class="n">— full record</span></div>
+    <div class="card"><div class="chart-box tall"><canvas id="ov_priceChart"></canvas></div></div>
+
+    <div class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>Current Trend Signal</h3>
+        <div id="trendSignal"></div>
+      </div>
+      <div class="card">
+        <h3>Latest Model Read</h3>
+        <div id="latestModelRead"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HISTORICAL / EDA ============ -->
+  <div class="view" id="view-historical">
+    <div class="section-title">Yearly Performance</div>
+    <div class="card"><div class="chart-box"><canvas id="yearlyChart"></canvas></div></div>
+
+    <div class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>Weekly-Sampled Volume</h3>
+        <div class="chart-box"><canvas id="volumeChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Drawdown from All-Time High</h3>
+        <div class="chart-box"><canvas id="drawdownChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>Daily Return Distribution</h3>
+        <div class="chart-box"><canvas id="returnHistChart"></canvas></div>
+        <div id="returnStats" style="margin-top:10px;"></div>
+      </div>
+      <div class="card">
+        <h3>Rolling 20-Day Volatility (weekly avg)</h3>
+        <div class="chart-box"><canvas id="volatilityChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="section-title">Feature Correlation Heatmap</div>
+    <div class="card"><div id="corrHeatmap"></div></div>
+  </div>
+
+  <!-- ============ TECHNICAL ============ -->
+  <div class="view" id="view-technical">
+    <div class="section-title">Price with Moving Averages &amp; Bollinger Bands <span class="n">— last ~2 years</span></div>
+    <div class="card"><div class="chart-box tall"><canvas id="techPriceChart"></canvas></div></div>
+
+    <div class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>RSI (14)</h3>
+        <div class="chart-box"><canvas id="rsiChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>MACD</h3>
+        <div class="chart-box"><canvas id="macdChart"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ REGIME ============ -->
+  <div class="view" id="view-regime">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Current Regime</h3>
+        <div id="currentRegimeBig"></div>
+      </div>
+      <div class="card">
+        <h3>Regime Transitions &amp; Avg Duration</h3>
+        <div id="regimeStats"></div>
+      </div>
+    </div>
+
+    <div class="section-title">Regime Characteristics</div>
+    <div class="card">
+      <table id="regimeTable"><thead><tr>
+        <th>Regime</th><th>% of Days</th><th>Avg 20d Return</th><th>Avg Volatility</th><th>Avg RSI</th><th>Avg Duration (days)</th>
+      </tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+
+  <!-- ============ ANOMALY ============ -->
+  <div class="view" id="view-anomaly">
+    <div class="section-title">Anomalies Detected on Price Timeline</div>
+    <div class="card"><div class="chart-box tall"><canvas id="anomalyChart"></canvas></div></div>
+
+    <div class="section-title">Top Anomalous Trading Days</div>
+    <div class="card">
+      <table id="anomalyTable"><thead><tr>
+        <th>Date</th><th>Return</th><th>Volume</th><th>Volatility</th><th>Anomaly Score</th>
+      </tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+
+  <!-- ============ ML ============ -->
+  <div class="view" id="view-ml">
+    <div class="section-title">Model Comparison <span class="n">— chronological train/test split</span></div>
+    <div class="card" id="modelCompare"></div>
+
+    <div class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>ROC Curves</h3>
+        <div class="chart-box"><canvas id="rocChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Test-Period Predictions vs Actual Price</h3>
+        <div class="chart-box"><canvas id="predChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="section-title">Model Explainability <span class="n">— feature importance</span></div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Built-in Feature Importance</h3>
+        <div id="featImportance"></div>
+      </div>
+      <div class="card">
+        <h3>Permutation Importance <span style="font-weight:400;color:var(--text-faint);">(ROC-AUC drop)</span></h3>
+        <div id="permImportance"></div>
+      </div>
+    </div>
+
+    <div class="section-title">Latest Prediction Explained</div>
+    <div class="card" id="latestExplanationFull"></div>
+
+    <div class="disclaimer">
+      <b>Honest read:</b> next-day direction accuracy across all three models (~50–52%) is statistically indistinguishable from the naive "yesterday's direction persists" baseline and from a coin flip (ROC-AUC ≈ 0.50–0.52). This matches well-established finance research: daily stock direction is close to a random walk and very hard to predict from historical technicals alone. AlphaVision reports this transparently — the analytical value here is in the regime detection, anomaly detection, and explainability, not an inflated accuracy claim.
+    </div>
+  </div>
+
+</main>
+
+<footer>AlphaVision · Built with Python, scikit-learn, K-Means, Isolation Forest &amp; Chart.js · Data: NVDA 1999–present</footer>
+
+<script>
+const DATA = __DASHBOARD_DATA__;
+
+Chart.defaults.color = '#8B93A3';
+Chart.defaults.borderColor = '#262C38';
+Chart.defaults.font.family = "'IBM Plex Mono', monospace";
+Chart.defaults.font.size = 11;
+
+function fmt(n, d=2){ return n===null||n===undefined||isNaN(n) ? '—' : Number(n).toFixed(d); }
+function fmtBig(n){ if(n===null||n===undefined) return '—'; if(Math.abs(n)>=1e9) return (n/1e9).toFixed(2)+'B'; if(Math.abs(n)>=1e6) return (n/1e6).toFixed(2)+'M'; return n.toFixed(0); }
+
+const regimeColors = {
+  'Strong Bullish': '#4ADE9E',
+  'Bearish / High Risk': '#F2665B',
+  'Sideways / Stable': '#6EA8FE',
+  'High-Volatility Growth': '#F2C14E',
+};
+function regimeColor(name){
+  for(const k in regimeColors){ if(name && name.includes(k.split(' ')[0])) return regimeColors[k]; }
+  return regimeColors[name] || '#B79CFF';
+}
+function regimeBadgeClass(name){
+  if(!name) return 'stable';
+  if(name.includes('Bullish')) return 'bullish';
+  if(name.includes('Bearish')) return 'bearish';
+  if(name.includes('Volatility')) return 'volatile';
+  return 'stable';
+}
+
+/* ---------------- STATUS BAR ---------------- */
+(function(){
+  const o = DATA.overview;
+  const ret = o.daily_return_pct;
+  const retClass = ret>=0 ? 'pos' : 'neg';
+  document.getElementById('statusbar').innerHTML = `
+    <span><span class="dot"></span>NVDA · <b>$${fmt(o.latest_price)}</b></span>
+    <span class="${retClass}">${ret>=0?'+':''}${fmt(ret)}% today</span>
+    <span>Regime: <b>${o.current_regime}</b></span>
+    <span>Vol(20d): <b>${fmt(o.current_volatility)}%</b></span>
+    <span>RSI(14): <b>${fmt(o.current_rsi,1)}</b></span>
+    <span>Trend: <b>${o.trend}</b></span>
+    <span style="color:var(--text-faint)">As of ${o.latest_date}</span>
+  `;
+})();
+
+/* ---------------- REGIME TICKER ---------------- */
+(function(){
+  const timeline = DATA.regime_timeline.filter(d=>d.value);
+  const wrap = document.getElementById('regimeTicker');
+  timeline.forEach(d=>{
+    const seg = document.createElement('div');
+    seg.className = 'seg';
+    seg.style.background = regimeColor(d.value);
+    seg.style.flex = '1 1 0';
+    seg.title = `${d.Date}: ${d.value}`;
+    wrap.appendChild(seg);
+  });
+  const legend = document.getElementById('regimeLegend');
+  const uniq = [...new Set(timeline.map(d=>d.value))];
+  uniq.forEach(name=>{
+    legend.innerHTML += `<div class="item"><span class="sw" style="background:${regimeColor(name)}"></span>${name}</div>`;
+  });
+})();
+
+/* ---------------- TABS ---------------- */
+document.querySelectorAll('#tabs button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('view-'+btn.dataset.view).classList.add('active');
+  });
+});
+
+/* ---------------- OVERVIEW ---------------- */
+(function(){
+  const o = DATA.overview;
+  const cards = [
+    {label:'Latest Price', val:'$'+fmt(o.latest_price), sub:o.latest_date, cls:''},
+    {label:'Daily Return', val:(o.daily_return_pct>=0?'+':'')+fmt(o.daily_return_pct)+'%', sub:'vs previous close', cls:o.daily_return_pct>=0?'up':'down'},
+    {label:'Current Regime', val:o.current_regime, sub:'K-Means, 4 clusters', cls:'', small:true},
+    {label:'20d Volatility', val:fmt(o.current_volatility)+'%', sub:'RSI '+fmt(o.current_rsi,1), cls:''},
+  ];
+  document.getElementById('overviewCards').innerHTML = cards.map(c=>`
+    <div class="card"><h3>${c.label}</h3><div class="stat ${c.cls}" style="${c.small?'font-size:17px;':''}">${c.val}</div><div class="stat-sub">${c.sub}</div></div>
+  `).join('');
+
+  const price = DATA.eda.price_series;
+  new Chart(document.getElementById('ov_priceChart'), {
+    type:'line',
+    data:{ labels: price.map(d=>d.Date), datasets:[{ data:price.map(d=>d.value), borderColor:'#4ADE9E', backgroundColor:'rgba(74,222,158,0.08)', fill:true, pointRadius:0, borderWidth:1.5, tension:0.1 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{ x:{ticks:{maxTicksLimit:10}}, y:{type:'logarithmic', ticks:{callback:v=>'$'+v}} } }
+  });
+
+  document.getElementById('trendSignal').innerHTML = `
+    <table><tbody>
+      <tr><td>SMA 20</td><td style="text-align:right;color:var(--text)">$${fmt(o.sma_20)}</td></tr>
+      <tr><td>SMA 50</td><td style="text-align:right;color:var(--text)">$${fmt(o.sma_50)}</td></tr>
+      <tr><td>SMA 200</td><td style="text-align:right;color:var(--text)">$${fmt(o.sma_200)}</td></tr>
+      <tr><td>Trend</td><td style="text-align:right;"><span class="badge ${o.trend==='Uptrend'?'bullish':'bearish'}">${o.trend}</span></td></tr>
+    </tbody></table>`;
+
+  const exp = DATA.latest_explanation;
+  document.getElementById('latestModelRead').innerHTML = `
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+      <span class="badge ${exp.prediction==='UP'?'bullish':'bearish'}" style="font-size:14px;padding:5px 14px;">${exp.prediction}</span>
+      <span style="font-family:var(--mono);color:var(--text-dim);font-size:12px;">${fmt(exp.probability_up*100,1)}% probability · ${exp.model_used}</span>
+    </div>
+    <div style="font-size:11.5px;color:var(--text-faint);">See ML Prediction tab for full reasoning and honest accuracy context.</div>`;
+})();
+
+/* ---------------- HISTORICAL / EDA ---------------- */
+(function(){
+  const yp = DATA.eda.yearly_performance;
+  new Chart(document.getElementById('yearlyChart'), {
+    type:'bar',
+    data:{ labels: yp.map(d=>d.year), datasets:[{ data:yp.map(d=>d.return_pct), backgroundColor: yp.map(d=>d.return_pct>=0?'#4ADE9E':'#F2665B'), borderRadius:3 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>c.parsed.y.toFixed(1)+'%'}}}, scales:{ y:{ticks:{callback:v=>v+'%'}} } }
+  });
+
+  const vs = DATA.eda.volume_series;
+  new Chart(document.getElementById('volumeChart'), {
+    type:'bar',
+    data:{ labels: vs.map(d=>d.Date), datasets:[{ data:vs.map(d=>d.value), backgroundColor:'#6EA8FE55' }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>fmtBig(c.parsed.y)}}}, scales:{ x:{ticks:{maxTicksLimit:8}}, y:{ticks:{callback:v=>fmtBig(v)}} } }
+  });
+
+  const dd = DATA.eda.drawdown_series;
+  new Chart(document.getElementById('drawdownChart'), {
+    type:'line',
+    data:{ labels: dd.map(d=>d.Date), datasets:[{ data:dd.map(d=>d.value*100), borderColor:'#F2665B', backgroundColor:'rgba(242,102,91,0.12)', fill:true, pointRadius:0, borderWidth:1 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>c.parsed.y.toFixed(1)+'%'}}}, scales:{ x:{ticks:{maxTicksLimit:8}}, y:{ticks:{callback:v=>v+'%'}} } }
+  });
+
+  const hist = DATA.eda.return_histogram;
+  const edges = hist.bin_edges;
+  const labels = edges.slice(0,-1).map((e,i)=>((e+edges[i+1])/2*100).toFixed(1)+'%');
+  new Chart(document.getElementById('returnHistChart'), {
+    type:'bar',
+    data:{ labels, datasets:[{ data:hist.counts, backgroundColor:'#B79CFF77', borderRadius:2 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{ x:{ticks:{maxTicksLimit:10}}, y:{} } }
+  });
+  const rs = DATA.eda.return_stats;
+  document.getElementById('returnStats').innerHTML = `
+    <div style="font-size:11.5px;color:var(--text-dim);font-family:var(--mono);display:flex;gap:16px;flex-wrap:wrap;">
+      <span>Mean: <b style="color:var(--text)">${fmt(rs.mean*100,3)}%</b></span>
+      <span>Std: <b style="color:var(--text)">${fmt(rs.std*100,2)}%</b></span>
+      <span>Skew: <b style="color:var(--text)">${fmt(rs.skew,2)}</b></span>
+      <span>Kurtosis: <b style="color:var(--text)">${fmt(rs.kurtosis,1)}</b></span>
+      <span>% Up Days: <b style="color:var(--up)">${fmt(rs.pct_positive_days,1)}%</b></span>
+    </div>`;
+
+  const vol = DATA.eda.volatility_series;
+  new Chart(document.getElementById('volatilityChart'), {
+    type:'line',
+    data:{ labels: vol.map(d=>d.Date), datasets:[{ data:vol.map(d=>d.value*100), borderColor:'#F2C14E', pointRadius:0, borderWidth:1.2 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>c.parsed.y.toFixed(2)+'%'}}}, scales:{ x:{ticks:{maxTicksLimit:8}}, y:{ticks:{callback:v=>v+'%'}} } }
+  });
+
+  const corr = DATA.eda.correlation_matrix;
+  let html = '<div style="display:grid;grid-template-columns:120px repeat('+corr.columns.length+',1fr);gap:2px;font-family:var(--mono);font-size:10px;">';
+  html += '<div></div>' + corr.columns.map(c=>`<div style="writing-mode:vertical-rl;text-align:right;color:var(--text-faint);padding:4px 0;">${c}</div>`).join('');
+  corr.values.forEach((row,i)=>{
+    html += `<div style="color:var(--text-faint);padding:4px 6px;">${corr.columns[i]}</div>`;
+    row.forEach(v=>{
+      const alpha = Math.abs(v);
+      const color = v>=0 ? `rgba(74,222,158,${alpha})` : `rgba(242,102,91,${alpha})`;
+      html += `<div style="background:${color};display:flex;align-items:center;justify-content:center;color:#fff;padding:6px 2px;border-radius:2px;">${v.toFixed(2)}</div>`;
+    });
+  });
+  html += '</div>';
+  document.getElementById('corrHeatmap').innerHTML = html;
+})();
+
+/* ---------------- TECHNICAL ---------------- */
+(function(){
+  const t = DATA.technical_series;
+  const labels = t.map(d=>d.Date);
+  new Chart(document.getElementById('techPriceChart'), {
+    type:'line',
+    data:{ labels, datasets:[
+      { label:'Price', data:t.map(d=>d.Adj_Close), borderColor:'#E8EAED', borderWidth:1.5, pointRadius:0 },
+      { label:'SMA 20', data:t.map(d=>d.sma_20), borderColor:'#4ADE9E', borderWidth:1, pointRadius:0 },
+      { label:'SMA 50', data:t.map(d=>d.sma_50), borderColor:'#6EA8FE', borderWidth:1, pointRadius:0 },
+      { label:'BB Upper', data:t.map(d=>d.bb_upper), borderColor:'#5C647344', borderWidth:1, pointRadius:0, borderDash:[3,3] },
+      { label:'BB Lower', data:t.map(d=>d.bb_lower), borderColor:'#5C647344', borderWidth:1, pointRadius:0, borderDash:[3,3] },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:true, labels:{boxWidth:10,font:{size:10}}}}, scales:{ x:{ticks:{maxTicksLimit:8}} } }
+  });
+
+  new Chart(document.getElementById('rsiChart'), {
+    type:'line',
+    data:{ labels, datasets:[{ data:t.map(d=>d.rsi_14), borderColor:'#B79CFF', pointRadius:0, borderWidth:1.2 }]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{ y:{min:0,max:100}, x:{ticks:{maxTicksLimit:8}} } }
+  });
+
+  new Chart(document.getElementById('macdChart'), {
+    type:'line',
+    data:{ labels, datasets:[
+      { label:'MACD', data:t.map(d=>d.macd), borderColor:'#4ADE9E', pointRadius:0, borderWidth:1.2 },
+      { label:'Signal', data:t.map(d=>d.macd_signal), borderColor:'#F2665B', pointRadius:0, borderWidth:1.2 },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:true, labels:{boxWidth:10,font:{size:10}}}}, scales:{ x:{ticks:{maxTicksLimit:8}} } }
+  });
+})();
+
+/* ---------------- REGIME ---------------- */
+(function(){
+  const r = DATA.regimes;
+  const current = r.current_regime;
+  document.getElementById('currentRegimeBig').innerHTML = `
+    <div class="badge ${regimeBadgeClass(current)}" style="font-size:16px;padding:8px 18px;">${current}</div>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--text-faint);font-family:var(--mono);">as of latest trading day</div>`;
+
+  document.getElementById('regimeStats').innerHTML = `
+    <div class="stat" style="font-size:22px;">${r.total_transitions}</div>
+    <div class="stat-sub">total regime changes across full history</div>`;
+
+  const tbody = document.querySelector('#regimeTable tbody');
+  r.clusters.sort((a,b)=>b.pct_of_days-a.pct_of_days).forEach(c=>{
+    const dur = r.avg_duration_days[c.regime_name];
+    tbody.innerHTML += `<tr>
+      <td><span class="badge ${regimeBadgeClass(c.regime_name)}">${c.regime_name}</span></td>
+      <td>${fmt(c.pct_of_days,1)}%</td>
+      <td>${fmt(c.avg_return_20d*100,2)}%</td>
+      <td>${fmt(c.avg_volatility*100,2)}%</td>
+      <td>${fmt(c.avg_rsi,1)}</td>
+      <td>${dur?fmt(dur,1):'—'}</td>
+    </tr>`;
+  });
+})();
+
+/* ---------------- ANOMALY ---------------- */
+(function(){
+  const series = DATA.anomaly_series;
+  const normal = series.filter(d=>d.anomaly_flag===1);
+  const anom = series.filter(d=>d.anomaly_flag===-1);
+  new Chart(document.getElementById('anomalyChart'), {
+    type:'scatter',
+    data:{ datasets:[
+      { label:'Price', data: series.map((d,i)=>({x:i,y:d.Adj_Close})), showLine:true, borderColor:'#5C6473', pointRadius:0, borderWidth:1 },
+      { label:'Anomaly', data: series.map((d,i)=> d.anomaly_flag===-1 ? {x:i,y:d.Adj_Close} : null).filter(Boolean), pointBackgroundColor:'#F2665B', pointRadius:4, pointBorderColor:'#0E1116', pointBorderWidth:1, showLine:false, type:'scatter' },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:true,labels:{boxWidth:10,font:{size:10}}}}, scales:{ x:{display:false}, y:{type:'logarithmic', ticks:{callback:v=>'$'+v}} } }
+  });
+
+  const tbody = document.querySelector('#anomalyTable tbody');
+  DATA.anomalies.slice(0,20).forEach(a=>{
+    tbody.innerHTML += `<tr>
+      <td>${a.Date}</td>
+      <td class="${a.return_1d>=0?'':''}" style="color:${a.return_1d>=0?'#4ADE9E':'#F2665B'}">${a.return_1d>=0?'+':''}${fmt(a.return_1d*100,2)}%</td>
+      <td>${fmtBig(a.Volume)}</td>
+      <td>${fmt(a.volatility_20*100,2)}%</td>
+      <td>${fmt(a.anomaly_score,3)}</td>
+    </tr>`;
+  });
+})();
+
+/* ---------------- ML ---------------- */
+(function(){
+  const mr = DATA.model_results;
+  const best = mr.best_model;
+  let html = `<div style="font-size:11.5px;color:var(--text-faint);font-family:var(--mono);margin-bottom:14px;">
+    Train: ${mr.train_range[0]} → ${mr.train_range[1]} (${mr.n_train} days) &nbsp;·&nbsp; Test: ${mr.test_range[0]} → ${mr.test_range[1]} (${mr.n_test} days) &nbsp;·&nbsp; Naive baseline accuracy: ${fmt(mr.naive_baseline_accuracy*100,1)}%
+  </div>`;
+  for(const [name,res] of Object.entries(mr.results)){
+    html += `<div class="model-row">
+      <div class="model-name ${name===best?'best':''}">${name}</div>
+      <span class="metric-pill">Acc ${fmt(res.accuracy*100,1)}%</span>
+      <span class="metric-pill">Prec ${fmt(res.precision*100,1)}%</span>
+      <span class="metric-pill">Rec ${fmt(res.recall*100,1)}%</span>
+      <span class="metric-pill">F1 ${fmt(res.f1*100,1)}%</span>
+      <span class="metric-pill" style="color:var(--amber)">AUC ${fmt(res.roc_auc,3)}</span>
+    </div>`;
+  }
+  document.getElementById('modelCompare').innerHTML = html;
+
+  const rocColors = {'Logistic Regression':'#6EA8FE','Random Forest':'#4ADE9E','Gradient Boosting':'#F2C14E'};
+  const rocDatasets = Object.entries(mr.roc_curves).map(([name,d])=>({
+    label:name, data:d.fpr.map((f,i)=>({x:f,y:d.tpr[i]})), borderColor:rocColors[name]||'#B79CFF', pointRadius:0, borderWidth:1.5, showLine:true,
+  }));
+  rocDatasets.push({label:'Random', data:[{x:0,y:0},{x:1,y:1}], borderColor:'#5C6473', borderDash:[4,4], pointRadius:0, borderWidth:1, showLine:true});
+  new Chart(document.getElementById('rocChart'), {
+    type:'scatter',
+    data:{ datasets: rocDatasets },
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:true,labels:{boxWidth:10,font:{size:10}}}}, scales:{ x:{title:{display:true,text:'False Positive Rate'}, min:0,max:1}, y:{title:{display:true,text:'True Positive Rate'}, min:0,max:1} } }
+  });
+
+  const preds = DATA.pred_series || [];
+  const correctPts = preds.map((d,i)=> d.predicted===d.target_up_down ? {x:i,y:d.Adj_Close} : null).filter(Boolean);
+  const wrongPts = preds.map((d,i)=> d.predicted!==d.target_up_down ? {x:i,y:d.Adj_Close} : null).filter(Boolean);
+  new Chart(document.getElementById('predChart'), {
+    type:'scatter',
+    data:{ datasets:[
+      { label:'Price', data:preds.map((d,i)=>({x:i,y:d.Adj_Close})), showLine:true, borderColor:'#5C6473', pointRadius:0, borderWidth:1.2 },
+      { label:'Correct call', data:correctPts, pointBackgroundColor:'#4ADE9E', pointRadius:2.5, showLine:false },
+      { label:'Wrong call', data:wrongPts, pointBackgroundColor:'#F2665B', pointRadius:2.5, showLine:false },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:true,labels:{boxWidth:10,font:{size:10}}}}, scales:{ x:{display:false}, y:{ticks:{callback:v=>'$'+v}} } }
+  });
+
+  function renderImportance(containerId, data, colorVar){
+    const max = Math.max(...data.map(d=>d.importance));
+    document.getElementById(containerId).innerHTML = data.map(d=>`
+      <div class="factor-bar">
+        <div class="factor-name">${d.feature}</div>
+        <div class="factor-track"><div class="factor-fill" style="width:${(d.importance/max*100)}%;background:${colorVar}"></div></div>
+        <div class="factor-val">${d.importance.toFixed(3)}</div>
+      </div>`).join('');
+  }
+  renderImportance('featImportance', DATA.feature_importance, '#4ADE9E');
+  renderImportance('permImportance', DATA.permutation_importance, '#6EA8FE');
+
+  const exp = DATA.latest_explanation;
+  let expHtml = `<div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+    <span class="badge ${exp.prediction==='UP'?'bullish':'bearish'}" style="font-size:15px;padding:6px 16px;">${exp.prediction}</span>
+    <span style="font-family:var(--mono);color:var(--text-dim);">${fmt(exp.probability_up*100,1)}% probability · ${exp.model_used} · ${exp.date}</span>
+  </div>`;
+  exp.top_factors.forEach(f=>{
+    const color = f.direction==='Positive' ? '#4ADE9E' : '#F2665B';
+    expHtml += `<div class="factor-bar">
+      <div class="factor-name">${f.feature}</div>
+      <div class="factor-track"><div class="factor-fill" style="width:${Math.min(f.importance*800,100)}%;background:${color}"></div></div>
+      <div class="factor-val" style="color:${color}">${f.direction}</div>
+    </div>`;
+  });
+  document.getElementById('latestExplanationFull').innerHTML = expHtml;
+})();
+</script>
+</body>
+</html>

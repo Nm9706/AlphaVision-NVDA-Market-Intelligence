@@ -1,0 +1,983 @@
+GradeDate,Firm,ToGrade,FromGrade,Action,priceTargetAction,currentPriceTarget,priorPriceTarget
+2016-08-08,Jefferies,Buy,,main,Raises,69.0,56.0
+2016-08-10,Barclays,Underweight,,main,Raises,40.0,30.0
+2016-08-12,Deutsche Bank,Hold,,main,Raises,51.0,32.0
+2016-08-12,UBS,Buy,,main,Raises,71.0,53.0
+2016-08-12,Jefferies,Buy,,main,Raises,73.0,69.0
+2016-08-12,RBC Capital,Outperform,Sector Perform,up,,0.0,0.0
+2016-08-12,Barclays,Underweight,,main,Raises,54.0,40.0
+2016-08-12,Goldman Sachs,Buy,,main,Raises,70.0,63.0
+2016-08-15,Argus Research,Buy,,main,Raises,0.0,0.0
+2016-09-20,SunTrust Robinson Humphrey,Neutral,,init,Announces,59.0,0.0
+2016-09-20,Susquehanna,Neutral,,init,Announces,66.0,0.0
+2016-10-25,B. Riley Securities,Buy,Buy,main,Raises,0.0,0.0
+2016-11-02,Citigroup,Buy,,init,Announces,0.0,0.0
+2016-11-11,Barclays,Equal-Weight,Underweight,up,Raises,72.0,54.0
+2016-11-14,Needham,Buy,Hold,up,,0.0,0.0
+2016-11-22,MKM Partners,Buy,,main,Raises,106.0,87.0
+2016-12-13,Loop Capital,Buy,,init,Announces,109.0,0.0
+2016-12-14,Evercore ISI Group,Buy,Hold,up,Announces,120.0,0.0
+2016-12-20,Mizuho,Buy,,main,Raises,115.0,80.0
+2017-02-06,Roth Capital,Neutral,Buy,down,,0.0,0.0
+2017-02-22,Nomura,Reduce,Buy,down,Lowers,90.0,100.0
+2017-02-23,BMO Capital,Underperform,Market Perform,down,Lowers,85.0,100.0
+2017-03-31,Macquarie,Neutral,,init,,0.0,0.0
+2017-04-04,Pacific Crest,Underweight,,down,,0.0,0.0
+2017-05-19,Bernstein,Outperform,,init,Announces,165.0,0.0
+2017-06-20,Pacific Crest,Sector Weight,Underweight,up,,0.0,0.0
+2017-07-10,Jefferies,Buy,,main,Raises,180.0,140.0
+2017-07-12,SunTrust Robinson Humphrey,Buy,Neutral,up,,0.0,0.0
+2017-08-11,Barclays,Equal-Weight,,main,Raises,140.0,105.0
+2017-08-11,Nomura,Reduce,,main,Raises,110.0,90.0
+2017-08-11,Citigroup,Buy,,main,Raises,185.0,180.0
+2017-08-14,Canaccord Genuity,Buy,,main,Raises,190.0,180.0
+2017-09-18,B of A Securities,Buy,,main,Raises,210.0,185.0
+2017-10-04,Barclays,Equal-Weight,,main,Raises,200.0,140.0
+2017-11-08,Deutsche Bank,Hold,,main,Raises,190.0,145.0
+2017-11-10,Barclays,Equal-Weight,,main,Raises,225.0,200.0
+2017-11-10,B of A Securities,Buy,,main,Raises,251.0,210.0
+2017-11-10,Morgan Stanley,Equal-Weight,,main,Raises,222.0,210.0
+2017-11-10,Loop Capital,Buy,,main,Raises,235.0,205.0
+2017-11-10,BMO Capital,Underperform,,main,Raises,135.0,90.0
+2017-11-10,Nomura,Neutral,Reduce,up,,0.0,110.0
+2017-11-13,BMO Capital,Market Perform,Underperform,up,,0.0,135.0
+2017-11-17,Canaccord Genuity,Buy,,main,Raises,250.0,225.0
+2018-02-09,Citigroup,Buy,Buy,main,Raises,270.0,240.0
+2018-02-09,Deutsche Bank,Hold,Hold,main,Raises,230.0,205.0
+2018-02-09,Morgan Stanley,Equal-Weight,Equal-Weight,main,Raises,258.0,222.0
+2018-02-09,B. Riley Securities,Buy,Buy,main,Raises,290.0,270.0
+2018-02-09,BMO Capital,Market Perform,Market Perform,main,Raises,225.0,200.0
+2018-04-05,UBS,Neutral,,init,Announces,250.0,0.0
+2018-04-09,Morgan Stanley,Overweight,Equal-Weight,up,Maintains,258.0,258.0
+2018-04-10,Morgan Stanley,Overweight,Equal-Weight,up,,0.0,258.0
+2018-05-03,Barclays,Overweight,Equal-Weight,up,,0.0,225.0
+2018-05-08,Deutsche Bank,Hold,Hold,main,Raises,240.0,230.0
+2018-05-11,B. Riley Securities,Buy,Buy,main,Raises,300.0,290.0
+2018-05-11,UBS,Neutral,Neutral,main,Raises,266.0,250.0
+2018-05-11,Barclays,Overweight,Overweight,main,Raises,300.0,280.0
+2018-05-17,Cowen & Co.,Outperform,,init,Announces,325.0,0.0
+2018-06-26,Benchmark,Buy,,init,Announces,280.0,0.0
+2018-06-26,FBN Securities,Outperform,,init,Announces,300.0,0.0
+2018-08-15,Wells Fargo,Outperform,Underperform,up,Raises,315.0,140.0
+2018-08-17,Stifel,Hold,Hold,main,Raises,250.0,243.0
+2018-08-17,Oppenheimer,Outperform,Perform,up,,0.0,0.0
+2018-09-25,Keybanc,Sector Weight,,init,,0.0,0.0
+2018-10-30,JP Morgan,Overweight,Neutral,up,Lowers,255.0,265.0
+2018-11-08,Morgan Stanley,Overweight,Overweight,main,Lowers,260.0,273.0
+2018-11-12,Citigroup,Buy,Buy,main,Lowers,270.0,300.0
+2018-11-13,Susquehanna,Positive,Neutral,up,,0.0,0.0
+2018-11-13,B. Riley Securities,Buy,Buy,main,Lowers,240.0,250.0
+2018-11-16,B. Riley Securities,Neutral,Buy,down,Lowers,190.0,240.0
+2018-11-16,Goldman Sachs,Buy,Conviction Buy,down,Lowers,200.0,283.0
+2018-11-16,Deutsche Bank,Hold,Hold,main,Lowers,190.0,260.0
+2018-11-16,Mizuho,Buy,Buy,main,Lowers,245.0,295.0
+2018-11-16,Barclays,Overweight,Overweight,main,Lowers,250.0,300.0
+2018-11-16,Wells Fargo,Outperform,Outperform,main,Lowers,235.0,315.0
+2018-11-16,Nomura,Neutral,Neutral,main,Lowers,200.0,225.0
+2018-11-16,BMO Capital,Market Perform,Market Perform,main,Lowers,175.0,225.0
+2018-11-16,Raymond James,Outperform,Outperform,main,Lowers,250.0,300.0
+2018-11-16,Jefferies,Buy,Buy,main,Lowers,246.0,320.0
+2018-11-20,Exane BNP Paribas,Underperform,Neutral,down,,0.0,0.0
+2018-11-26,Credit Suisse,Outperform,,init,Announces,225.0,0.0
+2018-12-12,RBC Capital,Outperform,Outperform,main,Lowers,230.0,260.0
+2018-12-27,RBC Capital,Outperform,Outperform,reit,Lowers,200.0,230.0
+2019-01-29,Morgan Stanley,Equal-Weight,Overweight,down,Lowers,148.0,220.0
+2019-01-29,Needham,Underperform,Buy,down,,0.0,0.0
+2019-01-29,UBS,Buy,Neutral,up,Lowers,180.0,190.0
+2019-02-11,Bernstein,Market Perform,Outperform,down,Lowers,175.0,250.0
+2019-02-22,Atlantic Equities,Overweight,,init,Announces,195.0,0.0
+2019-03-26,Piper Sandler,Overweight,,init,Announces,200.0,0.0
+2019-04-03,Nomura,Neutral,,init,Announces,147.0,0.0
+2019-04-12,DZ Bank,Sell,,down,Announces,170.0,0.0
+2019-05-13,Morgan Stanley,Equal-Weight,,main,Raises,170.0,148.0
+2019-05-14,Stifel,Hold,,main,Lowers,145.0,150.0
+2019-05-17,UBS,Buy,,main,Lowers,195.0,210.0
+2019-05-17,Summit Insights Group,Hold,Buy,down,,0.0,0.0
+2019-06-06,Barclays,Overweight,,main,Lowers,180.0,220.0
+2019-06-27,Wedbush,Outperform,,init,Announces,184.0,0.0
+2019-07-11,Cascend,Buy,Hold,up,Announces,190.0,0.0
+2019-08-16,Morgan Stanley,Equal-Weight,,main,Raises,180.0,170.0
+2019-09-23,SunTrust Robinson Humphrey,Buy,,main,Raises,216.0,210.0
+2019-10-07,RBC Capital,Outperform,,main,Raises,217.0,190.0
+2019-10-07,Evercore ISI Group,Outperform,,main,Raises,225.0,185.0
+2019-10-15,B of A Securities,Buy,,main,Raises,250.0,225.0
+2019-10-15,Cascend,Buy,,main,Raises,220.0,190.0
+2019-10-22,Wells Fargo,Outperform,,main,Raises,220.0,200.0
+2019-11-11,UBS,Buy,,main,Raises,240.0,195.0
+2019-11-11,Deutsche Bank,Hold,,main,Raises,190.0,160.0
+2019-11-12,Oppenheimer,Outperform,,main,Raises,250.0,190.0
+2019-11-12,Cascend,Buy,,main,Raises,240.0,220.0
+2019-11-15,SunTrust Robinson Humphrey,Buy,,main,Raises,240.0,216.0
+2019-11-15,JP Morgan,Overweight,,main,Raises,237.0,200.0
+2019-11-15,Barclays,Overweight,,main,Raises,225.0,170.0
+2019-11-15,Nomura,Neutral,,main,Raises,200.0,147.0
+2019-11-15,Morgan Stanley,Equal-Weight,,main,Raises,217.0,180.0
+2019-11-15,Raymond James,Outperform,,reit,Raises,240.0,180.0
+2019-11-15,Craig-Hallum,Buy,Hold,up,,0.0,0.0
+2019-11-15,Mizuho,Buy,,main,Raises,230.0,185.0
+2019-11-15,New Street Research,Neutral,Buy,down,,0.0,0.0
+2019-11-15,B of A Securities,Buy,,main,Raises,275.0,250.0
+2019-11-15,Citigroup,Buy,,main,Raises,245.0,200.0
+2019-11-15,Wells Fargo,Outperform,,main,Raises,240.0,220.0
+2019-11-15,Benchmark,Buy,,main,Raises,240.0,210.0
+2019-11-25,Morgan Stanley,Overweight,Equal-Weight,up,Announces,259.0,0.0
+2019-11-25,Cascend,Buy,,main,Raises,250.0,240.0
+2019-12-17,Piper Sandler,Overweight,,main,Raises,250.0,230.0
+2019-12-20,Wells Fargo,Overweight,,main,Raises,270.0,240.0
+2019-12-31,Benchmark,Buy,,main,Raises,275.0,240.0
+2020-01-10,B of A Securities,Buy,,reit,Raises,300.0,275.0
+2020-01-13,Argus Research,Buy,,main,Raises,300.0,240.0
+2020-01-13,Needham,Hold,Underperform,up,,0.0,0.0
+2020-01-13,Craig-Hallum,Buy,,reit,Raises,300.0,255.0
+2020-01-15,Piper Sandler,Overweight,,main,Raises,275.0,250.0
+2020-01-23,UBS,Buy,,main,Raises,300.0,240.0
+2020-02-10,RBC Capital,Outperform,,main,Raises,301.0,251.0
+2020-02-11,Wells Fargo,Overweight,,main,Raises,290.0,270.0
+2020-02-11,Oppenheimer,Outperform,,main,Raises,300.0,250.0
+2020-02-12,Wedbush,Outperform,,main,Raises,295.0,243.0
+2020-02-12,Susquehanna,Positive,,main,Raises,310.0,285.0
+2020-02-13,Cascend,Buy,,main,Raises,300.0,280.0
+2020-02-13,SunTrust Robinson Humphrey,Buy,,main,Raises,314.0,273.0
+2020-02-14,Craig-Hallum,Buy,,main,Raises,325.0,300.0
+2020-02-14,Cascend,Buy,,main,Raises,330.0,300.0
+2020-02-14,Oppenheimer,Outperform,,main,Raises,350.0,300.0
+2020-02-14,Morgan Stanley,Overweight,,main,Raises,304.0,259.0
+2020-02-14,Wedbush,Outperform,,main,Raises,311.0,295.0
+2020-02-14,Rosenblatt,Buy,,main,Raises,315.0,240.0
+2020-02-14,UBS,Buy,,main,Raises,320.0,300.0
+2020-02-14,Citigroup,Buy,,main,Raises,315.0,245.0
+2020-02-14,Raymond James,Outperform,,main,Raises,300.0,240.0
+2020-02-14,Wells Fargo,Overweight,,main,Raises,320.0,290.0
+2020-02-18,Argus Research,Buy,,reit,Raises,340.0,300.0
+2020-02-19,Bernstein,Outperform,Market Perform,up,Raises,360.0,300.0
+2020-02-25,Nomura,Reduce,Neutral,down,Lowers,230.0,235.0
+2020-03-18,Morgan Stanley,Overweight,,main,Lowers,268.0,304.0
+2020-03-20,Wells Fargo,Overweight,,main,Lowers,280.0,320.0
+2020-03-24,Needham,Buy,Hold,up,Announces,270.0,0.0
+2020-03-31,Susquehanna,Positive,,main,Raises,330.0,320.0
+2020-04-17,UBS,Buy,,main,Raises,330.0,305.0
+2020-04-28,Morgan Stanley,Overweight,,main,Raises,282.0,268.0
+2020-05-04,Susquehanna,Positive,,main,Raises,355.0,330.0
+2020-05-07,SunTrust Robinson Humphrey,Buy,,main,Raises,327.0,294.0
+2020-05-11,Needham,Buy,,main,Raises,360.0,270.0
+2020-05-13,Wedbush,Outperform,,main,Raises,340.0,311.0
+2020-05-15,Raymond James,Outperform,,reit,Raises,330.0,300.0
+2020-05-18,BMO Capital,Outperform,Market Perform,up,Raises,425.0,285.0
+2020-05-19,RBC Capital,Outperform,,main,Raises,385.0,350.0
+2020-05-19,Susquehanna,Positive,,main,Raises,410.0,355.0
+2020-05-22,Cascend,Buy,,main,Raises,380.0,370.0
+2020-05-22,Piper Sandler,Overweight,,main,Raises,390.0,350.0
+2020-05-22,UBS,Buy,,main,Raises,400.0,330.0
+2020-05-22,B of A Securities,Buy,,reit,Raises,420.0,360.0
+2020-05-22,Oppenheimer,Outperform,,main,Raises,400.0,350.0
+2020-05-22,Deutsche Bank,Hold,,main,Raises,315.0,300.0
+2020-05-22,Wells Fargo,Overweight,,main,Raises,430.0,360.0
+2020-05-22,Nomura,Reduce,,main,Raises,260.0,230.0
+2020-05-22,Mizuho,Buy,,reit,Raises,400.0,295.0
+2020-05-22,SunTrust Robinson Humphrey,Buy,,main,Raises,384.0,327.0
+2020-05-22,Rosenblatt,Buy,,main,Raises,400.0,340.0
+2020-05-22,Needham,Buy,,main,Raises,400.0,360.0
+2020-05-22,Wedbush,Outperform,,main,Raises,420.0,340.0
+2020-05-22,Raymond James,Outperform,,reit,Raises,370.0,330.0
+2020-05-26,Morgan Stanley,Overweight,,main,Raises,363.0,282.0
+2020-06-16,Morgan Stanley,Equal-Weight,Overweight,down,Announces,380.0,0.0
+2020-06-17,Jefferies,Buy,,main,Raises,415.0,405.0
+2020-07-07,B of A Securities,Buy,,main,Raises,460.0,420.0
+2020-07-10,Rosenblatt,Buy,,main,Raises,500.0,400.0
+2020-07-20,Barclays,Overweight,,main,Raises,450.0,390.0
+2020-08-13,Raymond James,Outperform,,main,Raises,500.0,370.0
+2020-08-14,Wedbush,Outperform,,main,Raises,500.0,420.0
+2020-08-17,Wells Fargo,Overweight,,main,Raises,510.0,430.0
+2020-08-20,RBC Capital,Outperform,,main,Raises,528.0,461.0
+2020-08-20,Rosenblatt,Buy,,main,Raises,600.0,500.0
+2020-08-20,Morgan Stanley,Equal-Weight,,main,Raises,507.0,380.0
+2020-08-20,Mizuho,Buy,,main,Raises,520.0,400.0
+2020-08-20,Raymond James,Outperform,,main,Raises,550.0,500.0
+2020-08-20,Credit Suisse,Outperform,,main,Raises,530.0,425.0
+2020-08-20,Barclays,Overweight,,main,Raises,525.0,450.0
+2020-08-20,Citigroup,Buy,,main,Raises,540.0,392.0
+2020-08-20,Oppenheimer,Outperform,,main,Raises,550.0,500.0
+2020-08-20,Wells Fargo,Overweight,,main,Raises,535.0,510.0
+2020-08-20,Jefferies,Buy,,main,Raises,570.0,415.0
+2020-08-20,Susquehanna,Positive,,main,Raises,560.0,540.0
+2020-08-20,Needham,Buy,,main,Raises,600.0,400.0
+2020-09-02,RBC Capital,Outperform,,main,Raises,610.0,528.0
+2020-09-02,Goldman Sachs,Buy,,main,Raises,585.0,528.0
+2020-09-02,Credit Suisse,Outperform,,main,Raises,620.0,530.0
+2020-09-02,B of A Securities,Buy,,main,Raises,650.0,600.0
+2020-09-02,Mizuho,Buy,,main,Raises,575.0,520.0
+2020-09-02,Benchmark,Buy,,main,Raises,600.0,540.0
+2020-09-14,Jefferies,Buy,,main,Raises,680.0,570.0
+2020-09-15,Needham,Buy,,main,Raises,700.0,600.0
+2020-09-15,Craig-Hallum,Hold,,main,Raises,500.0,480.0
+2020-10-06,Oppenheimer,Outperform,,main,Raises,600.0,550.0
+2020-10-06,Cascend,Buy,,main,Raises,590.0,560.0
+2020-10-06,BMO Capital,Outperform,,main,Raises,650.0,565.0
+2020-10-06,JP Morgan,Overweight,,main,Raises,605.0,510.0
+2020-10-12,Truist Securities,Buy,,main,Raises,623.0,550.0
+2020-11-19,Mizuho,Buy,,main,Raises,605.0,575.0
+2020-11-19,B of A Securities,Buy,,main,Raises,665.0,650.0
+2020-11-19,Rosenblatt,Buy,,main,Raises,650.0,600.0
+2020-11-19,Raymond James,Outperform,,main,Raises,600.0,550.0
+2021-01-15,Susquehanna,Positive,,main,Raises,625.0,610.0
+2021-01-15,Truist Securities,Buy,,main,Raises,672.0,643.0
+2021-01-26,Barclays,Overweight,,main,Raises,600.0,550.0
+2021-02-18,Oppenheimer,Outperform,,main,Raises,700.0,600.0
+2021-02-22,Deutsche Bank,Hold,,main,Raises,550.0,515.0
+2021-02-22,Susquehanna,Positive,Positive,main,Raises,700.0,625.0
+2021-02-24,Cascend,Buy,,main,Raises,640.0,620.0
+2021-02-25,Cowen & Co.,Outperform,,main,Raises,665.0,600.0
+2021-02-25,JP Morgan,Overweight,,main,Raises,660.0,605.0
+2021-02-25,Deutsche Bank,Hold,,main,Raises,560.0,550.0
+2021-02-25,Needham,Buy,,main,Raises,800.0,700.0
+2021-02-25,Piper Sandler,Overweight,,main,Raises,625.0,575.0
+2021-02-25,Raymond James,Outperform,,main,Raises,700.0,600.0
+2021-02-25,Mizuho,Buy,,main,Raises,650.0,605.0
+2021-04-13,Wells Fargo,Overweight,,main,Raises,715.0,625.0
+2021-04-13,Cowen & Co.,Outperform,,main,Raises,675.0,650.0
+2021-04-13,Barclays,Overweight,,main,Raises,650.0,600.0
+2021-04-13,Mizuho,Buy,,main,Raises,675.0,650.0
+2021-04-13,Rosenblatt,Buy,,main,Raises,800.0,700.0
+2021-04-13,Deutsche Bank,Hold,,main,Raises,575.0,560.0
+2021-04-15,Raymond James,Strong Buy,Outperform,up,Raises,750.0,700.0
+2021-05-05,Baird,Outperform,,init,Announces,800.0,0.0
+2021-05-25,Susquehanna,Positive,,reit,Maintains,700.0,0.0
+2021-05-27,Susquehanna,Positive,Positive,main,Raises,720.0,700.0
+2021-05-27,Truist Securities,Buy,,main,Raises,768.0,700.0
+2021-05-27,Piper Sandler,Overweight,,main,Raises,690.0,625.0
+2021-05-27,BMO Capital,Outperform,,main,Raises,750.0,680.0
+2021-05-27,Wedbush,Outperform,,main,Raises,700.0,640.0
+2021-05-27,Evercore ISI Group,Outperform,,main,Raises,750.0,675.0
+2021-05-27,Jefferies,Buy,,main,Raises,740.0,680.0
+2021-05-27,UBS,Buy,,main,Raises,735.0,670.0
+2021-05-27,Craig-Hallum,Buy,Hold,up,Raises,750.0,550.0
+2021-05-27,Keybanc,Overweight,,main,Raises,775.0,700.0
+2021-05-27,Deutsche Bank,Hold,,main,Raises,600.0,575.0
+2021-05-27,B of A Securities,Buy,,main,Raises,750.0,700.0
+2021-05-27,Mizuho,Buy,,main,Raises,710.0,675.0
+2021-06-17,Jefferies,Buy,,main,Raises,854.0,740.0
+2021-06-18,B of A Securities,Buy,,main,Raises,900.0,800.0
+2021-06-22,Raymond James,Strong Buy,,main,Raises,900.0,750.0
+2021-07-01,BMO Capital,Outperform,,main,Raises,1000.0,750.0
+2021-07-06,Keybanc,Overweight,,main,Raises,950.0,775.0
+2021-07-08,Truist Securities,Buy,,main,Raises,910.0,768.0
+2021-07-15,Mizuho,Buy,,main,Raises,900.0,710.0
+2021-08-04,Rosenblatt,Buy,,main,Raises,250.0,200.0
+2021-08-12,Wells Fargo,Overweight,,main,Raises,245.0,219.0
+2021-08-12,UBS,Buy,,main,Raises,230.0,184.0
+2021-08-12,Evercore ISI Group,Outperform,,main,Raises,250.0,187.5
+2021-08-19,Deutsche Bank,Hold,,main,Raises,185.0,150.0
+2021-08-19,Credit Suisse,Outperform,,main,Raises,225.0,175.0
+2021-08-19,Rosenblatt,Buy,,main,Raises,300.0,250.0
+2021-08-19,Summit Insights Group,Sell,Hold,down,,0.0,0.0
+2021-08-19,Needham,Buy,,main,Raises,245.0,200.0
+2021-08-19,Keybanc,Overweight,,main,Raises,245.0,238.0
+2021-08-19,Mizuho,Buy,,main,Raises,235.0,225.0
+2021-08-19,Barclays,Overweight,,main,Raises,225.0,205.0
+2021-09-17,B of A Securities,Buy,,main,Raises,275.0,260.0
+2021-09-28,Susquehanna,Positive,,main,Raises,250.0,220.0
+2021-10-05,Keybanc,Overweight,,main,Raises,260.0,245.0
+2021-10-25,Piper Sandler,Overweight,,main,Raises,260.0,225.0
+2021-11-04,Wells Fargo,Overweight,,main,Raises,320.0,245.0
+2021-11-10,B of A Securities,Buy,,main,Raises,340.0,275.0
+2021-11-11,Susquehanna,Positive,Positive,main,Raises,360.0,250.0
+2021-11-11,Oppenheimer,Outperform,,main,Raises,350.0,235.0
+2021-11-12,Wedbush,Neutral,Outperform,down,Raises,300.0,220.0
+2021-11-16,Credit Suisse,Outperform,,main,Raises,400.0,225.0
+2021-11-18,Keybanc,Overweight,,main,Raises,350.0,260.0
+2021-11-18,Piper Sandler,Overweight,,main,Raises,350.0,260.0
+2021-11-18,Mizuho,Buy,,main,Raises,335.0,235.0
+2021-11-18,Raymond James,Strong Buy,,main,Raises,365.0,225.0
+2021-11-18,Needham,Buy,,main,Raises,400.0,245.0
+2021-11-18,Truist Securities,Buy,,main,Raises,389.0,360.0
+2021-11-18,Deutsche Bank,Hold,,main,Raises,285.0,185.0
+2022-02-09,Susquehanna,Positive,,reit,Maintains,360.0,0.0
+2022-02-14,Truist Securities,Buy,,reit,Maintains,350.0,0.0
+2022-02-17,Mizuho,Buy,,main,Raises,345.0,335.0
+2022-02-17,Summit Insights Group,Hold,Buy,down,,0.0,0.0
+2022-03-15,TD Cowen,Outperform,,reit,Maintains,350.0,0.0
+2022-03-29,Tigress Financial,Buy,,main,Raises,410.0,400.0
+2022-04-08,Truist Securities,Buy,,main,Lowers,298.0,350.0
+2022-04-11,Baird,Neutral,Outperform,down,Lowers,225.0,360.0
+2022-04-12,Keybanc,Overweight,,main,Lowers,310.0,350.0
+2022-04-12,Susquehanna,Positive,Positive,main,Lowers,320.0,360.0
+2022-04-13,New Street Research,Buy,Neutral,up,Announces,280.0,0.0
+2022-04-20,Deutsche Bank,Hold,,main,Lowers,255.0,285.0
+2022-04-25,Barclays,Overweight,,main,Lowers,295.0,350.0
+2022-05-18,Susquehanna,Positive,,main,Lowers,280.0,320.0
+2022-05-19,Oppenheimer,Outperform,,main,Lowers,300.0,350.0
+2022-05-19,Wedbush,Neutral,,main,Lowers,190.0,300.0
+2022-05-20,Wells Fargo,Overweight,,main,Lowers,250.0,370.0
+2022-05-23,Bernstein,Outperform,,main,Lowers,225.0,325.0
+2022-05-23,UBS,Buy,,main,Lowers,280.0,350.0
+2022-05-24,Truist Securities,Buy,,main,Lowers,285.0,298.0
+2022-05-26,BMO Capital,Outperform,,main,Lowers,300.0,375.0
+2022-05-26,Cowen & Co.,Outperform,,main,Lowers,265.0,350.0
+2022-05-26,Mizuho,Buy,,main,Lowers,290.0,345.0
+2022-05-26,Raymond James,Strong Buy,,main,Lowers,250.0,365.0
+2022-05-26,JP Morgan,Overweight,,main,Lowers,285.0,350.0
+2022-05-26,Needham,Buy,,main,Lowers,240.0,400.0
+2022-05-26,Morgan Stanley,Equal-Weight,,main,Lowers,182.0,217.0
+2022-05-26,Susquehanna,Positive,,main,Lowers,260.0,280.0
+2022-05-26,Citigroup,Buy,,main,Lowers,315.0,350.0
+2022-05-26,Piper Sandler,Overweight,,main,Lowers,250.0,350.0
+2022-05-26,Truist Securities,Buy,,main,Lowers,283.0,285.0
+2022-05-26,Keybanc,Overweight,,main,Lowers,250.0,310.0
+2022-05-26,Deutsche Bank,Hold,,main,Lowers,190.0,255.0
+2022-05-27,Baird,Neutral,,main,Lowers,165.0,225.0
+2022-06-29,B of A Securities,Buy,,main,Lowers,220.0,270.0
+2022-07-11,Piper Sandler,Overweight,,main,Lowers,235.0,250.0
+2022-07-12,Citigroup,Buy,,main,Lowers,285.0,315.0
+2022-07-12,Keybanc,Overweight,,main,Lowers,230.0,250.0
+2022-07-13,Susquehanna,Positive,,main,Lowers,220.0,260.0
+2022-07-14,Baird,Neutral,,main,Lowers,150.0,165.0
+2022-07-20,Deutsche Bank,Hold,,main,Lowers,175.0,190.0
+2022-07-25,Barclays,Overweight,,main,Lowers,200.0,295.0
+2022-08-08,Craig-Hallum,Hold,Buy,down,Lowers,180.0,210.0
+2022-08-09,Susquehanna,Positive,,main,Lowers,210.0,220.0
+2022-08-09,Truist Securities,Buy,,main,Lowers,216.0,283.0
+2022-08-09,Raymond James,Strong Buy,,main,Lowers,240.0,250.0
+2022-08-09,Mizuho,Buy,,main,Lowers,250.0,290.0
+2022-08-25,Susquehanna,Positive,Positive,main,Lowers,200.0,210.0
+2022-08-25,Deutsche Bank,Hold,,main,Lowers,165.0,175.0
+2022-08-25,Truist Securities,Buy,,main,Lowers,198.0,216.0
+2022-08-25,Wedbush,Neutral,,main,Lowers,160.0,190.0
+2022-08-25,Baird,Neutral,,main,Lowers,135.0,150.0
+2022-08-25,Craig-Hallum,Hold,,main,Lowers,165.0,180.0
+2022-08-25,BMO Capital,Outperform,,main,Lowers,230.0,250.0
+2022-08-25,Benchmark,Buy,,main,Lowers,215.0,228.0
+2022-08-25,Barclays,Overweight,,main,Lowers,190.0,200.0
+2022-08-25,Raymond James,Strong Buy,,main,Lowers,210.0,240.0
+2022-08-25,Mizuho,Buy,,main,Lowers,225.0,250.0
+2022-08-25,Citigroup,Buy,,main,Lowers,248.0,285.0
+2022-08-25,JP Morgan,Overweight,,main,Lowers,220.0,230.0
+2022-09-01,Piper Sandler,Overweight,,main,Lowers,200.0,235.0
+2022-09-02,Needham,Buy,,main,Lowers,170.0,185.0
+2022-09-08,Stifel,Hold,,init,Announces,165.0,0.0
+2022-09-15,Mizuho,Buy,,main,Lowers,205.0,225.0
+2022-09-21,BMO Capital,Outperform,,main,Lowers,210.0,230.0
+2022-09-21,Susquehanna,Positive,,main,Lowers,190.0,200.0
+2022-09-29,Susquehanna,Positive,Positive,main,Lowers,180.0,190.0
+2022-10-11,Citigroup,Buy,,main,Lowers,210.0,248.0
+2022-10-18,Deutsche Bank,Hold,,main,Lowers,140.0,165.0
+2022-10-24,Barclays,Overweight,,main,Lowers,140.0,190.0
+2022-11-11,Oppenheimer,Outperform,,main,Lowers,225.0,250.0
+2022-11-17,Wedbush,Neutral,,main,Raises,175.0,160.0
+2022-11-17,Stifel,Hold,,main,Raises,175.0,165.0
+2022-11-17,Morgan Stanley,Equal-Weight,,main,Lowers,175.0,182.0
+2022-11-17,Summit Insights Group,Buy,Hold,up,,0.0,0.0
+2022-11-17,Raymond James,Strong Buy,,main,Lowers,190.0,210.0
+2022-11-17,Needham,Buy,,main,Raises,200.0,155.0
+2022-11-17,Mizuho,Buy,,main,Lowers,200.0,205.0
+2022-11-17,Susquehanna,Positive,,main,Raises,185.0,180.0
+2022-11-17,Deutsche Bank,Hold,,main,Raises,150.0,140.0
+2022-12-09,Tigress Financial,Buy,,main,Lowers,250.0,310.0
+2022-12-12,TD Cowen,Outperform,,main,Raises,220.0,200.0
+2022-12-15,HSBC,Reduce,,init,Announces,136.0,0.0
+2022-12-15,Evercore ISI Group,Outperform,,main,Raises,245.0,225.0
+2022-12-19,Needham,Buy,,main,Raises,230.0,200.0
+2023-01-11,Keybanc,Overweight,,main,Lowers,220.0,230.0
+2023-01-23,Barclays,Overweight,,main,Raises,250.0,170.0
+2023-01-23,Truist Securities,Buy,,main,Raises,238.0,198.0
+2023-02-14,B of A Securities,Buy,,main,Raises,255.0,215.0
+2023-02-16,DZ Bank,Sell,Buy,down,Announces,195.0,0.0
+2023-02-16,Susquehanna,Positive,,main,Raises,265.0,185.0
+2023-02-17,Keybanc,Overweight,,main,Raises,280.0,220.0
+2023-02-17,Oppenheimer,Outperform,,main,Raises,250.0,225.0
+2023-02-21,Morgan Stanley,Equal-Weight,,main,Raises,246.0,175.0
+2023-02-21,Oppenheimer,Outperform,,main,Raises,250.0,225.0
+2023-02-21,BMO Capital,Outperform,,main,Raises,240.0,210.0
+2023-02-21,Stifel,Hold,,main,Raises,207.0,175.0
+2023-02-22,Piper Sandler,Overweight,,main,Raises,225.0,200.0
+2023-02-23,Rosenblatt,Buy,,reit,Maintains,320.0,0.0
+2023-02-23,Craig-Hallum,Hold,,main,Raises,190.0,165.0
+2023-02-23,Jefferies,Buy,,main,Raises,300.0,275.0
+2023-02-23,Stifel,Hold,,main,Raises,225.0,207.0
+2023-02-23,Goldman Sachs,Buy,Neutral,up,Announces,275.0,0.0
+2023-02-23,Truist Securities,Buy,,main,Raises,266.0,238.0
+2023-02-23,B of A Securities,Buy,,main,Raises,275.0,255.0
+2023-02-23,Morgan Stanley,Equal-Weight,,main,Raises,255.0,246.0
+2023-02-23,Baird,Neutral,,main,Raises,230.0,150.0
+2023-02-23,BMO Capital,Outperform,,main,Raises,255.0,240.0
+2023-02-23,JP Morgan,Overweight,,main,Raises,250.0,220.0
+2023-02-23,Oppenheimer,Outperform,,main,Raises,275.0,250.0
+2023-02-23,TD Cowen,Outperform,,main,Raises,260.0,220.0
+2023-02-23,Needham,Buy,,main,Raises,270.0,230.0
+2023-02-23,Evercore ISI Group,Outperform,,main,Raises,300.0,245.0
+2023-02-23,Citigroup,Buy,,main,Raises,245.0,210.0
+2023-02-23,Wells Fargo,Overweight,,main,Raises,275.0,250.0
+2023-02-23,Piper Sandler,Overweight,,main,Raises,275.0,225.0
+2023-02-23,Barclays,Overweight,,main,Raises,275.0,250.0
+2023-02-23,Mizuho,Buy,,main,Raises,230.0,200.0
+2023-02-23,Deutsche Bank,Hold,,main,Raises,200.0,170.0
+2023-03-09,Susquehanna,Positive,,reit,Maintains,265.0,0.0
+2023-03-16,Wedbush,Neutral,,reit,Maintains,216.0,0.0
+2023-03-17,Morgan Stanley,Overweight,Equal-Weight,up,Raises,304.0,255.0
+2023-03-17,Citigroup,Buy,,main,Raises,305.0,245.0
+2023-03-21,Exane BNP Paribas,Neutral,Underperform,up,Announces,230.0,0.0
+2023-03-22,Needham,Buy,,reit,Maintains,270.0,0.0
+2023-03-22,Wells Fargo,Overweight,,main,Raises,320.0,275.0
+2023-03-22,Mizuho,Buy,,main,Raises,290.0,230.0
+2023-03-22,Rosenblatt,Buy,,reit,Maintains,320.0,0.0
+2023-03-22,TD Cowen,Outperform,,main,Raises,300.0,260.0
+2023-03-22,BMO Capital,Outperform,,main,Raises,305.0,255.0
+2023-03-22,Truist Securities,Buy,,main,Raises,289.0,266.0
+2023-03-22,Deutsche Bank,Hold,,main,Raises,220.0,200.0
+2023-03-22,Oppenheimer,Outperform,,main,Raises,300.0,275.0
+2023-03-23,Needham,Buy,,main,Raises,300.0,270.0
+2023-03-27,UBS,Buy,,main,Raises,315.0,270.0
+2023-03-28,Bernstein,Outperform,,main,Raises,300.0,265.0
+2023-03-29,Piper Sandler,Overweight,,main,Raises,300.0,275.0
+2023-03-30,Susquehanna,Positive,Positive,main,Raises,310.0,265.0
+2023-03-31,Tigress Financial,Buy,,reit,Raises,320.0,250.0
+2023-04-11,Keybanc,Overweight,,main,Raises,320.0,280.0
+2023-04-11,Piper Sandler,Overweight,,main,Raises,320.0,300.0
+2023-04-11,Evercore ISI Group,Outperform,,main,Raises,320.0,300.0
+2023-04-18,HSBC,Buy,Reduce,up,Raises,355.0,175.0
+2023-04-19,B of A Securities,Buy,,main,Raises,340.0,310.0
+2023-04-24,Evercore ISI Group,Outperform,,reit,Maintains,320.0,0.0
+2023-04-25,Erste Group,Buy,Hold,up,,0.0,0.0
+2023-05-10,Truist Securities,Buy,Buy,main,Raises,322.0,289.0
+2023-05-11,Rosenblatt,Buy,Buy,reit,Maintains,320.0,0.0
+2023-05-18,Oppenheimer,Outperform,Outperform,main,Raises,350.0,300.0
+2023-05-18,Susquehanna,Positive,Positive,main,Raises,350.0,310.0
+2023-05-22,Keybanc,Overweight,Overweight,main,Raises,375.0,320.0
+2023-05-22,Wedbush,Neutral,Neutral,main,Raises,290.0,216.0
+2023-05-23,Stifel,Hold,Hold,main,Raises,300.0,225.0
+2023-05-24,Citigroup,Buy,Buy,main,Raises,363.0,305.0
+2023-05-25,Jefferies,Buy,Buy,main,Raises,472.0,300.0
+2023-05-25,Evercore ISI Group,Outperform,Outperform,main,Raises,500.0,320.0
+2023-05-25,Craig-Hallum,Buy,Hold,up,Announces,500.0,0.0
+2023-05-25,Baird,Outperform,Neutral,up,Raises,475.0,300.0
+2023-05-25,Deutsche Bank,Hold,Hold,main,Raises,390.0,220.0
+2023-05-25,Stifel,Hold,Hold,main,Raises,370.0,300.0
+2023-05-25,BMO Capital,Outperform,Outperform,main,Raises,450.0,350.0
+2023-05-25,UBS,Buy,Buy,main,Raises,475.0,315.0
+2023-05-25,Piper Sandler,Overweight,Overweight,main,Raises,440.0,300.0
+2023-05-25,Rosenblatt,Buy,Buy,main,Raises,600.0,320.0
+2023-05-25,B of A Securities,Buy,Buy,main,Raises,450.0,340.0
+2023-05-25,TD Cowen,Outperform,Outperform,main,Raises,500.0,300.0
+2023-05-25,Morgan Stanley,Overweight,Overweight,main,Raises,450.0,304.0
+2023-05-25,Mizuho,Buy,Buy,main,Raises,400.0,290.0
+2023-05-25,Truist Securities,Buy,Buy,main,Raises,470.0,322.0
+2023-05-25,Keybanc,Overweight,Overweight,main,Raises,500.0,375.0
+2023-05-25,Bernstein,Outperform,Outperform,main,Raises,475.0,300.0
+2023-05-25,Barclays,Overweight,Overweight,main,Raises,500.0,275.0
+2023-05-25,Goldman Sachs,Buy,Buy,main,Raises,440.0,275.0
+2023-05-25,Citigroup,Buy,Buy,main,Raises,420.0,363.0
+2023-05-25,Wedbush,Outperform,Neutral,up,Announces,490.0,0.0
+2023-05-25,Oppenheimer,Outperform,Outperform,main,Raises,420.0,350.0
+2023-05-25,Susquehanna,Positive,Positive,main,Raises,450.0,350.0
+2023-05-25,Wells Fargo,Overweight,Overweight,main,Raises,450.0,320.0
+2023-05-25,JP Morgan,Overweight,Overweight,main,Raises,500.0,250.0
+2023-05-25,Needham,Buy,Buy,main,Raises,460.0,300.0
+2023-05-25,Raymond James,Strong Buy,Strong Buy,main,Raises,450.0,290.0
+2023-05-26,Goldman Sachs,Buy,Buy,main,Raises,440.0,275.0
+2023-05-31,B of A Securities,Buy,Buy,main,Raises,500.0,450.0
+2023-06-16,Morgan Stanley,Overweight,Overweight,main,Raises,500.0,450.0
+2023-06-22,Mizuho,Buy,Buy,reit,Maintains,400.0,0.0
+2023-06-29,Rosenblatt,Buy,Buy,reit,Maintains,600.0,0.0
+2023-06-30,Daiwa Capital,Outperform,Neutral,up,Raises,475.0,408.0
+2023-07-07,Tigress Financial,Buy,Buy,main,Raises,560.0,320.0
+2023-07-10,Goldman Sachs,Buy,Buy,main,Raises,495.0,440.0
+2023-07-11,Keybanc,Overweight,Overweight,main,Raises,550.0,500.0
+2023-07-14,Truist Securities,Buy,Buy,main,Raises,545.0,470.0
+2023-07-20,Wolfe Research,Outperform,,init,Announces,570.0,0.0
+2023-07-20,Barclays,Overweight,Overweight,main,Raises,600.0,500.0
+2023-07-20,Susquehanna,Positive,Positive,main,Raises,575.0,450.0
+2023-07-24,Mizuho,Buy,Buy,main,Raises,530.0,400.0
+2023-08-15,UBS,Buy,Buy,main,Raises,540.0,475.0
+2023-08-15,Wells Fargo,Overweight,Overweight,main,Raises,500.0,450.0
+2023-08-15,Baird,Outperform,Outperform,main,Raises,570.0,475.0
+2023-08-16,Piper Sandler,Overweight,Overweight,main,Raises,500.0,450.0
+2023-08-16,Raymond James,Strong Buy,Strong Buy,main,Raises,500.0,450.0
+2023-08-17,Rosenblatt,Buy,Buy,main,Raises,800.0,600.0
+2023-08-17,Oppenheimer,Outperform,Outperform,main,Raises,500.0,420.0
+2023-08-18,Wedbush,Outperform,Outperform,reit,Maintains,490.0,0.0
+2023-08-21,BMO Capital,Outperform,Outperform,main,Raises,550.0,450.0
+2023-08-21,Keybanc,Overweight,Overweight,main,Raises,620.0,550.0
+2023-08-21,HSBC,Buy,Buy,main,Raises,780.0,600.0
+2023-08-24,Truist Securities,Buy,Buy,main,Raises,668.0,545.0
+2023-08-24,Craig-Hallum,Buy,Buy,main,Raises,700.0,500.0
+2023-08-24,Argus Research,Buy,Buy,main,Raises,600.0,450.0
+2023-08-24,Jefferies,Buy,Buy,main,Raises,610.0,500.0
+2023-08-24,TD Cowen,Outperform,Outperform,main,Raises,600.0,500.0
+2023-08-24,Susquehanna,Positive,Positive,main,Raises,600.0,575.0
+2023-08-24,Wells Fargo,Overweight,Overweight,main,Raises,600.0,500.0
+2023-08-24,Baird,Outperform,Outperform,main,Raises,750.0,570.0
+2023-08-24,UBS,Buy,Buy,main,Raises,560.0,540.0
+2023-08-24,Wedbush,Outperform,Outperform,main,Raises,600.0,490.0
+2023-08-24,Benchmark,Buy,Buy,main,Raises,625.0,475.0
+2023-08-24,BMO Capital,Outperform,Outperform,main,Raises,600.0,550.0
+2023-08-24,Morgan Stanley,Overweight,Overweight,main,Raises,630.0,500.0
+2023-08-24,Keybanc,Overweight,Overweight,main,Raises,670.0,620.0
+2023-08-24,Wolfe Research,Outperform,Outperform,main,Raises,630.0,570.0
+2023-08-24,Piper Sandler,Overweight,Overweight,main,Raises,620.0,500.0
+2023-08-24,Mizuho,Buy,Buy,main,Raises,590.0,530.0
+2023-08-24,JP Morgan,Overweight,Overweight,main,Raises,600.0,500.0
+2023-08-24,Citigroup,Buy,Buy,main,Raises,630.0,520.0
+2023-08-24,Oppenheimer,Outperform,Outperform,main,Raises,650.0,500.0
+2023-08-24,Raymond James,Strong Buy,Strong Buy,main,Raises,600.0,500.0
+2023-08-24,Barclays,Overweight,Overweight,main,Raises,650.0,600.0
+2023-08-24,Rosenblatt,Buy,Buy,main,Raises,1100.0,800.0
+2023-08-24,Deutsche Bank,Hold,Hold,main,Raises,560.0,440.0
+2023-08-24,WestPark Capital,Buy,Hold,up,Announces,690.0,0.0
+2023-08-24,Stifel,Buy,Hold,up,Raises,600.0,440.0
+2023-08-24,Exane BNP Paribas,Outperform,Neutral,up,Announces,745.0,0.0
+2023-08-24,B of A Securities,Buy,Buy,main,Raises,650.0,550.0
+2023-10-02,Goldman Sachs,Buy,Buy,main,,0.0,0.0
+2023-10-03,Keybanc,Overweight,Overweight,main,Raises,750.0,670.0
+2023-10-18,Citigroup,Buy,Buy,main,Lowers,575.0,630.0
+2023-10-18,Morgan Stanley,Overweight,Overweight,main,Lowers,600.0,630.0
+2023-10-20,Keybanc,Overweight,Overweight,main,Lowers,650.0,750.0
+2023-11-09,Bernstein,Outperform,Outperform,reit,Maintains,675.0,0.0
+2023-11-17,Stifel,Buy,Buy,reit,Maintains,600.0,0.0
+2023-11-17,Piper Sandler,Overweight,Overweight,reit,Maintains,620.0,0.0
+2023-11-17,Wedbush,Outperform,Outperform,reit,Maintains,600.0,0.0
+2023-11-22,Needham,Buy,Buy,reit,Maintains,600.0,0.0
+2023-11-22,Oppenheimer,Outperform,Outperform,reit,Maintains,650.0,0.0
+2023-11-22,Stifel,Buy,Buy,main,Raises,665.0,600.0
+2023-11-22,UBS,Buy,Buy,main,Raises,580.0,560.0
+2023-11-22,Edward Jones,Hold,Buy,down,,0.0,0.0
+2023-11-22,Susquehanna,Positive,Positive,reit,Maintains,625.0,0.0
+2023-11-22,BMO Capital,Outperform,Outperform,main,Raises,650.0,600.0
+2023-11-22,Wedbush,Outperform,Outperform,reit,Maintains,600.0,0.0
+2023-11-22,Wells Fargo,Overweight,Overweight,main,Raises,675.0,600.0
+2023-11-22,Morgan Stanley,Overweight,Overweight,main,Raises,603.0,600.0
+2023-11-22,Benchmark,Buy,Buy,reit,Maintains,625.0,0.0
+2023-11-22,Mizuho,Buy,Buy,main,Raises,625.0,590.0
+2024-01-03,DA Davidson,Neutral,,init,Announces,410.0,0.0
+2024-01-16,Keybanc,Overweight,Overweight,main,Raises,740.0,650.0
+2024-01-18,Tigress Financial,Buy,Buy,main,Raises,790.0,560.0
+2024-01-19,Raymond James,Strong Buy,Strong Buy,main,Raises,700.0,600.0
+2024-01-23,Cantor Fitzgerald,Overweight,,init,Announces,775.0,0.0
+2024-01-29,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,775.0,0.0
+2024-02-05,Goldman Sachs,Buy,Buy,main,Raises,800.0,625.0
+2024-02-07,Morgan Stanley,Overweight,Overweight,main,Raises,750.0,603.0
+2024-02-12,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,775.0,0.0
+2024-02-13,Mizuho,Buy,Buy,main,Raises,825.0,625.0
+2024-02-14,Susquehanna,Positive,Positive,main,Raises,850.0,625.0
+2024-02-16,Loop Capital,Buy,,init,Announces,1200.0,0.0
+2024-02-16,Wedbush,Outperform,Outperform,main,Raises,800.0,600.0
+2024-02-16,Oppenheimer,Outperform,Outperform,main,Raises,850.0,650.0
+2024-02-16,Wells Fargo,Overweight,Overweight,main,Raises,840.0,675.0
+2024-02-20,Baird,Outperform,Outperform,main,Raises,1050.0,750.0
+2024-02-20,Rosenblatt,Buy,Buy,reit,Maintains,1100.0,0.0
+2024-02-20,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,775.0,0.0
+2024-02-22,Wolfe Research,Outperform,Outperform,main,Raises,900.0,630.0
+2024-02-22,Bernstein,Outperform,Outperform,main,Raises,1000.0,700.0
+2024-02-22,Cantor Fitzgerald,Overweight,Overweight,main,Raises,900.0,775.0
+2024-02-22,Argus Research,Buy,Buy,main,Raises,850.0,600.0
+2024-02-22,DA Davidson,Neutral,Neutral,main,Raises,620.0,410.0
+2024-02-22,Craig-Hallum,Buy,Buy,main,Raises,850.0,700.0
+2024-02-22,HSBC,Buy,Buy,main,Raises,880.0,835.0
+2024-02-22,Needham,Buy,Buy,main,Raises,850.0,600.0
+2024-02-22,Deutsche Bank,Hold,Hold,main,Raises,720.0,560.0
+2024-02-22,Keybanc,Overweight,Overweight,main,Raises,1100.0,740.0
+2024-02-22,UBS,Buy,Buy,main,Lowers,800.0,850.0
+2024-02-22,Jefferies,Buy,Buy,main,Raises,780.0,610.0
+2024-02-22,JP Morgan,Overweight,Overweight,main,Raises,850.0,650.0
+2024-02-22,Morgan Stanley,Overweight,Overweight,main,Raises,795.0,750.0
+2024-02-22,Stifel,Buy,Buy,main,Raises,910.0,865.0
+2024-02-22,Wedbush,Outperform,Outperform,main,Raises,850.0,800.0
+2024-02-22,Benchmark,Buy,Buy,main,Raises,1000.0,625.0
+2024-02-22,B of A Securities,Buy,Buy,main,Raises,925.0,800.0
+2024-02-22,Truist Securities,Buy,Buy,main,Raises,911.0,691.0
+2024-02-22,Mizuho,Buy,Buy,main,Raises,850.0,825.0
+2024-02-22,Oppenheimer,Outperform,Outperform,reit,Maintains,850.0,850.0
+2024-02-29,Tigress Financial,Buy,Buy,main,Raises,985.0,790.0
+2024-03-04,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,900.0,0.0
+2024-03-06,CICC,Outperform,,init,Announces,870.0,0.0
+2024-03-07,Mizuho,Buy,Buy,main,Raises,1000.0,850.0
+2024-03-11,Cantor Fitzgerald,Overweight,Overweight,main,Raises,1200.0,900.0
+2024-03-13,B of A Securities,Buy,Buy,main,Raises,1100.0,925.0
+2024-03-18,HSBC,Buy,Buy,main,Raises,1050.0,880.0
+2024-03-18,Truist Securities,Buy,Buy,main,Raises,1177.0,911.0
+2024-03-19,Keybanc,Overweight,Overweight,main,Maintains,1100.0,1100.0
+2024-03-19,Susquehanna,Positive,Positive,main,Raises,1050.0,850.0
+2024-03-19,Wells Fargo,Overweight,Overweight,main,Raises,970.0,840.0
+2024-03-19,Wedbush,Outperform,Outperform,reit,Maintains,1000.0,1000.0
+2024-03-20,Stifel,Buy,Buy,reit,Maintains,910.0,0.0
+2024-03-20,Deutsche Bank,Hold,Hold,main,Raises,850.0,720.0
+2024-03-20,Goldman Sachs,Buy,Buy,main,Raises,1000.0,875.0
+2024-03-20,Argus Research,Buy,Buy,main,Raises,950.0,850.0
+2024-03-20,Citigroup,Buy,Buy,main,Raises,1030.0,820.0
+2024-03-20,Piper Sandler,Overweight,Overweight,main,Raises,1050.0,850.0
+2024-03-20,Oppenheimer,Outperform,Outperform,main,Raises,1100.0,850.0
+2024-03-20,Benchmark,Buy,Buy,reit,Maintains,1000.0,1000.0
+2024-03-21,TD Cowen,Outperform,Outperform,main,Raises,1100.0,900.0
+2024-03-22,UBS,Buy,Buy,main,Raises,1100.0,800.0
+2024-04-04,Susquehanna,Positive,Positive,main,Maintains,1050.0,1050.0
+2024-04-08,Keybanc,Overweight,Overweight,main,Raises,1200.0,1100.0
+2024-04-11,Raymond James,Strong Buy,Strong Buy,main,Raises,1100.0,850.0
+2024-04-16,Evercore ISI Group,Outperform,,init,Announces,1160.0,0.0
+2024-04-30,UBS,Buy,Buy,main,Raises,1150.0,1100.0
+2024-05-07,Goldman Sachs,Buy,Buy,main,Raises,1100.0,1000.0
+2024-05-10,HSBC,Buy,Buy,main,Raises,1350.0,1050.0
+2024-05-14,Wells Fargo,Overweight,Overweight,main,Raises,1150.0,970.0
+2024-05-16,Wedbush,Outperform,Outperform,reit,Maintains,1000.0,1000.0
+2024-05-17,Oppenheimer,Outperform,Outperform,reit,Maintains,1100.0,1100.0
+2024-05-20,Barclays,Overweight,Overweight,main,Raises,1100.0,850.0
+2024-05-20,Susquehanna,Positive,Positive,main,Raises,1100.0,1050.0
+2024-05-20,Baird,Outperform,Outperform,main,Raises,1200.0,1050.0
+2024-05-20,Stifel,Buy,Buy,main,Raises,1085.0,910.0
+2024-05-20,Rosenblatt,Buy,Buy,main,Maintains,1400.0,1400.0
+2024-05-23,Citigroup,Buy,Buy,main,Raises,1260.0,1030.0
+2024-05-23,Deutsche Bank,Hold,Hold,main,Raises,1000.0,850.0
+2024-05-23,Wedbush,Outperform,Outperform,main,Raises,1200.0,1000.0
+2024-05-23,Cantor Fitzgerald,Overweight,Overweight,main,Raises,1400.0,1200.0
+2024-05-23,Argus Research,Buy,Buy,main,Raises,1100.0,950.0
+2024-05-23,Morgan Stanley,Overweight,Overweight,main,Raises,1160.0,1000.0
+2024-05-23,Jefferies,Buy,Buy,main,Raises,1350.0,1200.0
+2024-05-23,Raymond James,Strong Buy,Strong Buy,reit,Raises,1200.0,1100.0
+2024-05-23,Wells Fargo,Overweight,Overweight,main,Raises,1250.0,1150.0
+2024-05-23,UBS,Buy,Buy,main,Raises,1200.0,1150.0
+2024-05-23,Benchmark,Buy,Buy,main,Raises,1350.0,1000.0
+2024-05-23,Oppenheimer,Outperform,Outperform,reit,Maintains,1100.0,1100.0
+2024-05-23,Truist Securities,Buy,Buy,main,Raises,1288.0,1177.0
+2024-05-23,Craig-Hallum,Buy,Buy,main,Raises,1250.0,850.0
+2024-05-23,JP Morgan,Overweight,Overweight,main,Raises,1150.0,850.0
+2024-05-23,Barclays,Overweight,Overweight,main,Raises,1200.0,1100.0
+2024-05-23,Wolfe Research,Outperform,Outperform,main,Raises,1250.0,1200.0
+2024-05-23,Goldman Sachs,Buy,Buy,main,Raises,1200.0,1100.0
+2024-05-23,Needham,Buy,Buy,main,Raises,1200.0,850.0
+2024-05-23,B of A Securities,Buy,Buy,main,Raises,1320.0,1100.0
+2024-05-23,Evercore ISI Group,Outperform,Outperform,main,Raises,1310.0,1160.0
+2024-05-23,TD Cowen,Buy,Buy,main,Raises,1200.0,1100.0
+2024-05-23,Piper Sandler,Overweight,Overweight,main,Raises,1200.0,1050.0
+2024-05-23,Mizuho,Buy,Buy,main,Raises,1180.0,1000.0
+2024-05-23,Stifel,Buy,Buy,main,Raises,1140.0,1085.0
+2024-05-23,Keybanc,Overweight,Overweight,main,Raises,1300.0,1200.0
+2024-05-23,Rosenblatt,Buy,Buy,main,Maintains,1400.0,1400.0
+2024-05-23,Bernstein,Outperform,Outperform,main,Raises,1300.0,1000.0
+2024-05-23,Susquehanna,Positive,Positive,main,Raises,1200.0,1100.0
+2024-06-04,Mizuho,Buy,Buy,main,Raises,1275.0,1180.0
+2024-06-10,Susquehanna,Positive,Positive,main,Adjusts,145.0,120.0
+2024-06-10,Barclays,Overweight,Overweight,main,Adjusts,145.0,120.0
+2024-06-10,TD Cowen,Buy,Buy,main,Adjusts,140.0,120.0
+2024-06-10,Morgan Stanley,Overweight,Overweight,main,Adjusts,0.0,0.0
+2024-06-11,Argus Research,Buy,Buy,main,Adjusts,150.0,110.0
+2024-06-11,Goldman Sachs,Buy,Buy,main,Raises,135.0,120.0
+2024-06-11,Evercore ISI Group,Outperform,Outperform,main,Raises,145.0,131.0
+2024-06-18,Rosenblatt,Buy,Buy,main,Raises,200.0,140.0
+2024-06-18,Wells Fargo,Overweight,Overweight,main,Raises,155.0,125.0
+2024-06-18,Tigress Financial,Buy,Buy,main,Raises,170.0,98.5
+2024-06-21,Melius Research,Buy,Buy,main,Raises,160.0,125.0
+2024-06-24,Jefferies,Buy,Buy,main,Raises,150.0,135.0
+2024-06-26,Citigroup,Buy,Buy,main,Raises,150.0,126.0
+2024-06-26,Cantor Fitzgerald,Overweight,Overweight,main,Raises,175.0,140.0
+2024-06-27,Truist Securities,Buy,Buy,reit,Raises,140.0,128.8
+2024-07-01,Morgan Stanley,Overweight,Overweight,main,Raises,144.0,116.0
+2024-07-05,New Street Research,Neutral,Buy,down,,0.0,0.0
+2024-07-08,UBS,Buy,Buy,main,Raises,150.0,120.0
+2024-07-09,Keybanc,Overweight,Overweight,main,Raises,180.0,130.0
+2024-07-12,Benchmark,Buy,Buy,main,Raises,170.0,135.0
+2024-07-15,TD Cowen,Buy,Buy,main,Raises,165.0,140.0
+2024-07-22,Loop Capital,Buy,Buy,main,Raises,175.0,120.0
+2024-07-22,Piper Sandler,Overweight,Overweight,main,Raises,140.0,120.0
+2024-08-05,Goldman Sachs,Buy,Buy,main,Maintains,135.0,135.0
+2024-08-05,Deutsche Bank,Hold,Hold,main,Maintains,100.0,100.0
+2024-08-06,New Street Research,Buy,Neutral,up,Announces,120.0,0.0
+2024-08-19,Goldman Sachs,Buy,Buy,reit,Maintains,135.0,135.0
+2024-08-21,HSBC,Buy,Buy,main,Raises,145.0,135.0
+2024-08-22,Rosenblatt,Buy,Buy,main,Maintains,200.0,200.0
+2024-08-23,Evercore ISI Group,Outperform,Outperform,main,Raises,150.0,145.0
+2024-08-23,Wedbush,Outperform,Outperform,main,Raises,138.0,120.0
+2024-08-26,Loop Capital,Buy,Buy,reit,Maintains,175.0,175.0
+2024-08-27,Truist Securities,Buy,Buy,main,Raises,145.0,140.0
+2024-08-29,Bernstein,Outperform,Outperform,main,Raises,155.0,130.0
+2024-08-29,Piper Sandler,Overweight,Overweight,main,Maintains,140.0,140.0
+2024-08-29,Wedbush,Outperform,Outperform,reit,Maintains,138.0,138.0
+2024-08-29,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,175.0,175.0
+2024-08-29,DA Davidson,Neutral,Neutral,main,Maintains,90.0,90.0
+2024-08-29,Benchmark,Buy,Buy,reit,Maintains,170.0,170.0
+2024-08-29,Truist Securities,Buy,Buy,main,Raises,148.0,145.0
+2024-08-29,JP Morgan,Overweight,Overweight,main,Raises,155.0,115.0
+2024-08-29,WestPark Capital,Buy,Buy,main,Raises,165.0,127.5
+2024-08-29,Wells Fargo,Overweight,Overweight,main,Raises,165.0,155.0
+2024-08-29,B of A Securities,Buy,Buy,main,Raises,165.0,150.0
+2024-08-29,Rosenblatt,Buy,Buy,main,Maintains,200.0,200.0
+2024-08-29,Baird,Outperform,Outperform,main,Raises,150.0,120.0
+2024-08-29,Needham,Buy,Buy,main,Raises,145.0,120.0
+2024-08-29,Raymond James,Strong Buy,Strong Buy,main,Raises,140.0,120.0
+2024-08-29,Mizuho,Outperform,Outperform,main,Raises,140.0,132.0
+2024-08-29,Morgan Stanley,Overweight,Overweight,main,Raises,150.0,144.0
+2024-08-29,Craig-Hallum,Buy,Buy,main,Raises,165.0,125.0
+2024-09-05,B of A Securities,Buy,Buy,reit,Maintains,165.0,165.0
+2024-09-18,William Blair,Outperform,,init,,0.0,0.0
+2024-10-08,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,175.0,175.0
+2024-10-08,UBS,Buy,Buy,reit,Maintains,150.0,150.0
+2024-10-10,Morgan Stanley,Overweight,Overweight,reit,Maintains,150.0,150.0
+2024-10-11,Goldman Sachs,Buy,Buy,main,Raises,150.0,135.0
+2024-10-18,B of A Securities,Buy,Buy,main,Raises,190.0,165.0
+2024-11-11,Morgan Stanley,Overweight,Overweight,main,Raises,160.0,150.0
+2024-11-11,Piper Sandler,Overweight,Overweight,main,Raises,175.0,140.0
+2024-11-11,Melius Research,Buy,Buy,main,Raises,185.0,165.0
+2024-11-11,UBS,Buy,Buy,main,Raises,185.0,150.0
+2024-11-12,Redburn Atlantic,Buy,,init,Announces,178.0,0.0
+2024-11-12,Mizuho,Outperform,Outperform,main,Raises,165.0,140.0
+2024-11-13,Citigroup,Buy,Buy,main,Raises,170.0,150.0
+2024-11-14,Raymond James,Strong Buy,Strong Buy,main,Raises,170.0,140.0
+2024-11-14,Wedbush,Outperform,Outperform,main,Raises,160.0,138.0
+2024-11-14,HSBC,Buy,Buy,main,Raises,200.0,145.0
+2024-11-14,Oppenheimer,Outperform,Outperform,main,Raises,175.0,150.0
+2024-11-14,Susquehanna,Positive,Positive,main,Raises,180.0,160.0
+2024-11-18,Rosenblatt,Buy,Buy,main,Maintains,200.0,200.0
+2024-11-19,Truist Securities,Buy,Buy,main,Raises,167.0,148.0
+2024-11-19,Stifel,Buy,Buy,main,Raises,180.0,165.0
+2024-11-20,Loop Capital,Buy,Buy,reit,Maintains,175.0,175.0
+2024-11-21,JP Morgan,Overweight,Overweight,main,Raises,170.0,155.0
+2024-11-21,Truist Securities,Buy,Buy,main,Raises,169.0,167.0
+2024-11-21,Wedbush,Outperform,Outperform,main,Raises,175.0,160.0
+2024-11-21,Mizuho,Outperform,Outperform,main,Raises,175.0,165.0
+2024-11-21,TD Cowen,Buy,Buy,main,Raises,175.0,165.0
+2024-11-21,Citigroup,Buy,Buy,main,Raises,175.0,170.0
+2024-11-21,Deutsche Bank,Hold,Hold,main,Raises,140.0,115.0
+2024-11-21,B of A Securities,Buy,Buy,reit,Maintains,190.0,190.0
+2024-11-21,Oppenheimer,Outperform,Outperform,reit,Maintains,175.0,175.0
+2024-11-21,Barclays,Overweight,Overweight,main,Raises,160.0,145.0
+2024-11-21,Wells Fargo,Overweight,Overweight,main,Raises,185.0,165.0
+2024-11-21,Craig-Hallum,Buy,Buy,main,Raises,175.0,165.0
+2024-11-21,Melius Research,Buy,Buy,main,Raises,195.0,185.0
+2024-11-21,Needham,Buy,Buy,main,Raises,160.0,145.0
+2024-11-21,Benchmark,Buy,Buy,main,Raises,190.0,170.0
+2024-11-21,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,175.0,175.0
+2024-11-21,Rosenblatt,Buy,Buy,main,Raises,220.0,200.0
+2024-11-21,Evercore ISI Group,Outperform,Outperform,main,Raises,190.0,189.0
+2024-11-21,Morgan Stanley,Overweight,Overweight,main,Raises,168.0,160.0
+2024-11-21,Goldman Sachs,Buy,Buy,main,Raises,165.0,150.0
+2024-11-22,Phillip Securities,Accumulate,Buy,down,Raises,160.0,155.0
+2024-11-22,DA Davidson,Neutral,Neutral,main,Raises,135.0,90.0
+2024-12-16,Truist Securities,Buy,Buy,main,Raises,204.0,169.0
+2024-12-20,Morgan Stanley,Overweight,Overweight,main,Lowers,166.0,168.0
+2025-01-07,B of A Securities,Buy,Buy,reit,Maintains,190.0,190.0
+2025-01-07,Benchmark,Buy,Buy,reit,Maintains,190.0,190.0
+2025-01-08,Rosenblatt,Buy,Buy,main,Maintains,220.0,220.0
+2025-01-13,HSBC,Buy,Buy,main,Lowers,185.0,195.0
+2025-01-17,Barclays,Overweight,Overweight,main,Raises,175.0,160.0
+2025-01-27,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,200.0,200.0
+2025-01-28,Tigress Financial,Strong Buy,Buy,up,Raises,220.0,170.0
+2025-01-28,Morgan Stanley,Overweight,Overweight,main,Lowers,152.0,166.0
+2025-02-20,Keybanc,Overweight,Overweight,main,Raises,190.0,180.0
+2025-02-20,Baird,Outperform,Outperform,reit,Maintains,195.0,195.0
+2025-02-24,Rosenblatt,Buy,Buy,main,Maintains,220.0,220.0
+2025-02-25,Evercore ISI Group,Outperform,Outperform,reit,Maintains,190.0,190.0
+2025-02-27,Rosenblatt,Buy,Buy,main,Maintains,220.0,220.0
+2025-02-27,Needham,Buy,Buy,reit,Maintains,160.0,160.0
+2025-02-27,B of A Securities,Buy,Buy,main,Raises,200.0,190.0
+2025-02-27,Morgan Stanley,Overweight,Overweight,main,Raises,162.0,152.0
+2025-02-27,Truist Securities,Buy,Buy,main,Raises,205.0,204.0
+2025-02-27,Benchmark,Buy,Buy,reit,Maintains,190.0,190.0
+2025-02-27,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,200.0,200.0
+2025-02-27,DA Davidson,Neutral,Neutral,main,Maintains,135.0,135.0
+2025-03-14,Mizuho,Outperform,Outperform,main,Lowers,168.0,175.0
+2025-03-19,Rosenblatt,Buy,Buy,main,Maintains,220.0,220.0
+2025-03-19,Susquehanna,Positive,Positive,main,Maintains,180.0,180.0
+2025-03-19,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,200.0,200.0
+2025-03-19,Benchmark,Buy,Buy,reit,Maintains,190.0,190.0
+2025-03-19,B of A Securities,Buy,Buy,reit,Maintains,200.0,200.0
+2025-03-19,Needham,Buy,Buy,reit,Maintains,160.0,160.0
+2025-03-19,Keybanc,Overweight,Overweight,reit,,0.0,0.0
+2025-03-20,Benchmark,Buy,Buy,reit,Maintains,190.0,190.0
+2025-03-20,DA Davidson,Neutral,Neutral,main,Lowers,125.0,135.0
+2025-04-09,TD Cowen,Buy,Buy,main,Lowers,140.0,175.0
+2025-04-11,Citigroup,Buy,Buy,main,Lowers,150.0,163.0
+2025-04-14,DA Davidson,Neutral,Neutral,main,Lowers,120.0,125.0
+2025-04-16,Rosenblatt,Buy,Buy,main,Lowers,200.0,220.0
+2025-04-16,DA Davidson,Neutral,Neutral,main,Maintains,120.0,120.0
+2025-04-16,Raymond James,Strong Buy,Strong Buy,main,Lowers,150.0,170.0
+2025-04-16,Piper Sandler,Overweight,Overweight,main,Lowers,150.0,175.0
+2025-04-16,Wedbush,Outperform,Outperform,reit,Maintains,175.0,175.0
+2025-04-16,Evercore ISI Group,Outperform,Outperform,reit,Maintains,190.0,190.0
+2025-04-16,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,200.0,200.0
+2025-04-16,B of A Securities,Buy,Buy,main,Lowers,160.0,200.0
+2025-04-17,UBS,Buy,Buy,main,Lowers,180.0,185.0
+2025-04-22,Barclays,Overweight,Overweight,main,Lowers,155.0,175.0
+2025-04-23,Rosenblatt,Buy,Buy,main,Lowers,178.0,200.0
+2025-04-25,Morgan Stanley,Overweight,Overweight,main,Lowers,160.0,162.0
+2025-04-30,Seaport Global,Sell,,init,Announces,100.0,0.0
+2025-05-12,UBS,Buy,Buy,main,Lowers,175.0,180.0
+2025-05-14,B of A Securities,Buy,Buy,main,Raises,160.0,150.0
+2025-05-22,Wedbush,Outperform,Outperform,reit,Maintains,175.0,175.0
+2025-05-29,B of A Securities,Buy,Buy,main,Raises,180.0,160.0
+2025-05-29,Truist Securities,Buy,Buy,main,Raises,210.0,205.0
+2025-05-29,Raymond James,Strong Buy,Strong Buy,main,Raises,165.0,150.0
+2025-05-29,Piper Sandler,Overweight,Overweight,main,Raises,180.0,150.0
+2025-05-29,Mizuho,Outperform,Outperform,main,Raises,170.0,168.0
+2025-05-29,Citigroup,Buy,Buy,main,Raises,180.0,150.0
+2025-05-29,Needham,Buy,Buy,reit,Maintains,160.0,160.0
+2025-05-29,Barclays,Overweight,Overweight,main,Raises,170.0,155.0
+2025-05-29,Benchmark,Buy,Buy,reit,Maintains,190.0,190.0
+2025-05-29,Morgan Stanley,Overweight,Overweight,main,Raises,170.0,160.0
+2025-05-29,DA Davidson,Neutral,Neutral,main,Raises,135.0,120.0
+2025-05-29,Rosenblatt,Buy,Buy,main,Raises,200.0,178.0
+2025-06-16,Oppenheimer,Outperform,Outperform,reit,Maintains,175.0,175.0
+2025-06-17,Barclays,Overweight,Overweight,main,Raises,200.0,170.0
+2025-06-25,Loop Capital,Buy,Buy,main,Raises,250.0,175.0
+2025-07-03,Mizuho,Outperform,Outperform,main,Raises,185.0,170.0
+2025-07-07,Citigroup,Buy,Buy,main,Raises,190.0,180.0
+2025-07-10,Goldman Sachs,Buy,,init,Announces,185.0,0.0
+2025-07-15,Oppenheimer,Outperform,Outperform,main,Raises,200.0,175.0
+2025-07-15,DZ Bank,Buy,Buy,main,Raises,195.0,160.0
+2025-07-15,Melius Research,Buy,Buy,main,Raises,235.0,205.0
+2025-07-15,B of A Securities,Buy,Buy,main,Raises,220.0,180.0
+2025-07-16,Needham,Buy,Buy,main,Raises,200.0,160.0
+2025-07-16,Mizuho,Outperform,Outperform,main,Raises,192.0,185.0
+2025-07-30,Morgan Stanley,Overweight,Overweight,main,Raises,200.0,170.0
+2025-08-04,B of A Securities,Buy,Buy,reit,Maintains,220.0,220.0
+2025-08-07,Goldman Sachs,Buy,Buy,main,Raises,200.0,185.0
+2025-08-11,Wells Fargo,Overweight,Overweight,main,Raises,220.0,185.0
+2025-08-13,Piper Sandler,Overweight,Overweight,main,Raises,225.0,180.0
+2025-08-14,Mizuho,Outperform,Outperform,main,Raises,205.0,192.0
+2025-08-18,Cantor Fitzgerald,Overweight,Overweight,main,Raises,240.0,200.0
+2025-08-18,Morgan Stanley,Overweight,Overweight,main,Raises,206.0,200.0
+2025-08-19,TD Cowen,Buy,Buy,main,Raises,235.0,140.0
+2025-08-20,Keybanc,Overweight,Overweight,main,Raises,215.0,190.0
+2025-08-21,UBS,Buy,Buy,main,Raises,205.0,175.0
+2025-08-21,Wedbush,Outperform,Outperform,main,Raises,210.0,175.0
+2025-08-22,Evercore ISI Group,Outperform,Outperform,main,Raises,214.0,190.0
+2025-08-25,Baird,Outperform,Outperform,main,Raises,225.0,195.0
+2025-08-25,Stifel,Buy,Buy,main,Raises,212.0,202.0
+2025-08-28,Citigroup,Buy,Buy,main,Raises,210.0,190.0
+2025-08-28,JP Morgan,Overweight,Overweight,main,Raises,215.0,170.0
+2025-08-28,DA Davidson,Neutral,Neutral,main,Raises,195.0,135.0
+2025-08-28,Goldman Sachs,Buy,Buy,reit,Maintains,200.0,200.0
+2025-08-28,Craig-Hallum,Buy,Buy,main,Raises,245.0,195.0
+2025-08-28,Oppenheimer,Outperform,Outperform,main,Raises,225.0,200.0
+2025-08-28,Morgan Stanley,Overweight,Overweight,main,Raises,210.0,206.0
+2025-08-28,Truist Securities,Buy,Buy,main,Raises,228.0,210.0
+2025-08-28,Wedbush,Outperform,Outperform,reit,Maintains,210.0,210.0
+2025-08-28,Keybanc,Overweight,Overweight,main,Raises,230.0,215.0
+2025-08-28,Bernstein,Outperform,Outperform,main,Raises,225.0,185.0
+2025-08-28,Rosenblatt,Buy,Buy,main,Raises,215.0,200.0
+2025-08-28,Benchmark,Buy,Buy,main,Raises,220.0,190.0
+2025-08-28,Needham,Buy,Buy,reit,Maintains,200.0,200.0
+2025-08-28,B of A Securities,Buy,Buy,main,Raises,235.0,220.0
+2025-08-28,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,240.0,240.0
+2025-09-04,JP Morgan,Overweight,Overweight,main,Maintains,215.0,215.0
+2025-09-08,Citigroup,Buy,Buy,main,Lowers,200.0,210.0
+2025-09-11,DA Davidson,Buy,Neutral,up,Raises,210.0,195.0
+2025-09-23,DA Davidson,Buy,Buy,main,Maintains,210.0,210.0
+2025-09-23,Rosenblatt,Buy,Buy,main,Maintains,215.0,215.0
+2025-09-23,Evercore ISI Group,Outperform,Outperform,main,Raises,225.0,214.0
+2025-09-25,Barclays,Overweight,Overweight,main,Raises,240.0,200.0
+2025-09-29,Jefferies,Buy,Buy,main,Raises,220.0,205.0
+2025-09-30,Citigroup,Buy,Buy,main,Raises,210.0,200.0
+2025-09-30,Keybanc,Overweight,Overweight,main,Raises,250.0,230.0
+2025-10-03,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,240.0,240.0
+2025-10-09,Cantor Fitzgerald,Overweight,Overweight,main,Raises,300.0,240.0
+2025-10-13,Mizuho,Outperform,Outperform,main,Raises,225.0,205.0
+2025-10-15,HSBC,Buy,Hold,up,Raises,320.0,200.0
+2025-10-29,B of A Securities,Buy,Buy,main,Raises,275.0,235.0
+2025-10-29,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,300.0,300.0
+2025-10-29,UBS,Buy,Buy,main,Raises,235.0,205.0
+2025-10-29,DA Davidson,Buy,Buy,main,Raises,250.0,210.0
+2025-11-03,Goldman Sachs,Buy,Buy,main,Raises,240.0,210.0
+2025-11-03,Loop Capital,Buy,Buy,main,Raises,350.0,250.0
+2025-11-03,Rosenblatt,Buy,Buy,main,Raises,240.0,215.0
+2025-11-10,Citigroup,Buy,Buy,main,Raises,220.0,210.0
+2025-11-13,Susquehanna,Positive,Positive,main,Raises,230.0,210.0
+2025-11-13,Oppenheimer,Outperform,Outperform,main,Raises,265.0,225.0
+2025-11-14,Morgan Stanley,Overweight,Overweight,main,Raises,220.0,210.0
+2025-11-14,Keybanc,Overweight,Overweight,reit,Maintains,250.0,250.0
+2025-11-14,Wells Fargo,Overweight,Overweight,main,Raises,265.0,220.0
+2025-11-18,Stifel,Buy,Buy,main,Raises,250.0,212.0
+2025-11-20,Mizuho,Outperform,Outperform,main,Raises,245.0,235.0
+2025-11-20,Citigroup,Buy,Buy,main,Raises,270.0,220.0
+2025-11-20,Barclays,Overweight,Overweight,main,Raises,275.0,240.0
+2025-11-20,JP Morgan,Overweight,Overweight,main,Raises,250.0,215.0
+2025-11-20,Jefferies,Buy,Buy,main,Raises,250.0,240.0
+2025-11-20,Oppenheimer,Outperform,Outperform,reit,Maintains,265.0,265.0
+2025-11-20,Evercore ISI Group,Outperform,Outperform,main,Raises,352.0,261.0
+2025-11-20,Susquehanna,Positive,Positive,main,Raises,250.0,230.0
+2025-11-20,Truist Securities,Buy,Buy,main,Raises,255.0,228.0
+2025-11-20,Morgan Stanley,Overweight,Overweight,main,Raises,235.0,220.0
+2025-11-20,Baird,Outperform,Outperform,main,Raises,275.0,225.0
+2025-11-20,Argus Research,Buy,Buy,reit,Maintains,220.0,220.0
+2025-11-20,DA Davidson,Buy,Buy,main,Maintains,250.0,250.0
+2025-11-20,Wedbush,Outperform,Outperform,main,Raises,230.0,210.0
+2025-11-20,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,300.0,300.0
+2025-11-20,Rosenblatt,Buy,Buy,main,Raises,245.0,240.0
+2025-11-20,Keybanc,Overweight,Overweight,main,Raises,275.0,250.0
+2025-11-20,Melius Research,Buy,Buy,main,Raises,320.0,300.0
+2025-11-20,Benchmark,Buy,Buy,main,Raises,250.0,220.0
+2025-11-20,Deutsche Bank,Hold,Hold,main,Raises,215.0,180.0
+2025-11-20,Bernstein,Outperform,Outperform,main,Raises,275.0,225.0
+2025-12-01,Morgan Stanley,Overweight,Overweight,main,Raises,250.0,235.0
+2025-12-18,Tigress Financial,Strong Buy,Strong Buy,main,Raises,350.0,280.0
+2025-12-19,Truist Securities,Buy,Buy,main,Raises,275.0,255.0
+2025-12-26,Bernstein,Outperform,Outperform,reit,Maintains,275.0,275.0
+2025-12-26,Baird,Outperform,Outperform,reit,Maintains,275.0,275.0
+2025-12-26,B of A Securities,Buy,Buy,reit,Maintains,275.0,275.0
+2025-12-29,Stifel,Buy,Buy,reit,Maintains,250.0,250.0
+2025-12-29,Truist Securities,Buy,Buy,reit,Maintains,275.0,275.0
+2026-01-09,Mizuho,Outperform,Outperform,main,Raises,275.0,245.0
+2026-01-15,RBC Capital,Outperform,,init,Announces,240.0,0.0
+2026-01-16,Jefferies,Buy,Buy,main,Raises,275.0,250.0
+2026-02-18,Needham,Buy,Buy,reit,Maintains,240.0,240.0
+2026-02-23,Wedbush,Outperform,Outperform,reit,Maintains,230.0,230.0
+2026-02-23,Keybanc,Overweight,Overweight,reit,Maintains,275.0,275.0
+2026-02-23,DA Davidson,Buy,Buy,main,Maintains,250.0,250.0
+2026-02-24,HSBC,Buy,Buy,main,Lowers,310.0,320.0
+2026-02-26,JP Morgan,Overweight,Overweight,main,Raises,265.0,250.0
+2026-02-26,Citigroup,Buy,Buy,main,Raises,300.0,270.0
+2026-02-26,Morgan Stanley,Overweight,Overweight,main,Raises,260.0,250.0
+2026-02-26,TD Cowen,Buy,Buy,reit,Maintains,235.0,235.0
+2026-02-26,Bernstein,Outperform,Outperform,main,Raises,300.0,275.0
+2026-02-26,Oppenheimer,Outperform,Outperform,reit,Maintains,265.0,265.0
+2026-02-26,DA Davidson,Buy,Buy,main,Maintains,250.0,250.0
+2026-02-26,B of A Securities,Buy,Buy,main,Raises,300.0,275.0
+2026-02-26,Wedbush,Outperform,Outperform,main,Raises,300.0,230.0
+2026-02-26,Benchmark,Buy,Buy,reit,Maintains,250.0,250.0
+2026-02-26,Needham,Buy,Buy,reit,Maintains,240.0,240.0
+2026-02-26,RBC Capital,Outperform,Outperform,main,Raises,250.0,240.0
+2026-02-26,Truist Securities,Buy,Buy,main,Raises,283.0,275.0
+2026-02-26,Keybanc,Overweight,Overweight,reit,Maintains,275.0,275.0
+2026-02-26,Rosenblatt,Buy,Buy,main,Raises,300.0,245.0
+2026-03-03,Wedbush,Outperform,Outperform,main,Raises,300.0,230.0
+2026-03-05,Tigress Financial,Strong Buy,Strong Buy,main,Raises,360.0,350.0
+2026-03-12,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,300.0,300.0
+2026-03-17,TD Cowen,Buy,Buy,reit,Maintains,235.0,235.0
+2026-03-17,Keybanc,Overweight,Overweight,reit,Maintains,275.0,275.0
+2026-03-17,RBC Capital,Outperform,Outperform,reit,Maintains,250.0,250.0
+2026-03-17,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,300.0,300.0
+2026-03-17,Benchmark,Buy,Buy,reit,Maintains,250.0,250.0
+2026-03-17,Rosenblatt,Buy,Buy,main,Maintains,300.0,300.0
+2026-03-18,Rosenblatt,Buy,Buy,main,Raises,325.0,300.0
+2026-03-18,Truist Securities,Buy,Buy,main,Raises,287.0,283.0
+2026-03-18,Needham,Buy,Buy,reit,Maintains,240.0,240.0
+2026-03-19,Raymond James,Strong Buy,Strong Buy,main,Raises,323.0,291.0
+2026-03-23,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,300.0,300.0
+2026-03-23,Rosenblatt,Buy,Buy,main,Maintains,325.0,325.0
+2026-03-31,Benchmark,Buy,Buy,reit,Maintains,250.0,250.0
+2026-05-12,Wells Fargo,Overweight,Overweight,main,Raises,315.0,265.0
+2026-05-14,UBS,Buy,Buy,main,Raises,275.0,245.0
+2026-05-14,Cantor Fitzgerald,Overweight,Overweight,main,Raises,350.0,300.0
+2026-05-14,RBC Capital,Outperform,Outperform,reit,Maintains,250.0,250.0
+2026-05-15,TD Cowen,Buy,Buy,main,Raises,275.0,235.0
+2026-05-18,Wedbush,Outperform,Outperform,reit,Maintains,300.0,300.0
+2026-05-18,Morgan Stanley,Overweight,Overweight,main,Raises,285.0,260.0
+2026-05-18,DA Davidson,Buy,Buy,main,Raises,300.0,250.0
+2026-05-18,Keybanc,Overweight,Overweight,main,Raises,300.0,275.0
+2026-05-19,HSBC,Buy,Buy,main,Raises,325.0,295.0
+2026-05-21,UBS,Buy,Buy,main,Raises,280.0,275.0
+2026-05-21,Evercore ISI Group,Outperform,Outperform,main,Raises,413.0,352.0
+2026-05-21,DA Davidson,Buy,Buy,main,Maintains,300.0,300.0
+2026-05-21,Truist Securities,Buy,Buy,reit,Raises,307.0,287.0
+2026-05-21,RBC Capital,Outperform,Outperform,main,Raises,270.0,250.0
+2026-05-21,Cantor Fitzgerald,Overweight,Overweight,reit,Maintains,350.0,350.0
+2026-05-21,Wedbush,Outperform,Outperform,main,Raises,330.0,300.0
+2026-05-21,Stifel,Buy,Buy,main,Raises,282.0,250.0
+2026-05-21,JP Morgan,Overweight,Overweight,main,Raises,280.0,265.0
+2026-05-21,Morgan Stanley,Overweight,Overweight,main,Raises,288.0,285.0
+2026-05-21,Rosenblatt,Buy,Buy,main,Maintains,325.0,325.0
+2026-05-21,Keybanc,Overweight,Overweight,main,Raises,310.0,300.0
+2026-05-21,Benchmark,Buy,Buy,main,Raises,335.0,250.0
+2026-05-21,B of A Securities,Buy,Buy,main,Raises,350.0,320.0
+2026-05-21,Baird,Outperform,Outperform,main,Raises,500.0,300.0
+2026-05-21,Needham,Buy,Buy,main,Raises,270.0,240.0
+2026-05-21,Jefferies,Buy,Buy,main,Raises,300.0,275.0
+2026-05-27,Tigress Financial,Strong Buy,Strong Buy,main,Raises,425.0,360.0
+2026-06-01,DA Davidson,Buy,Buy,main,Maintains,300.0,300.0
+2026-06-02,Needham,Buy,Buy,reit,Maintains,270.0,270.0
+2026-06-05,China Renaissance,Buy,,init,Announces,319.0,0.0
